@@ -28,6 +28,8 @@
   // 把 [xxx] 变成黄色高亮，把 \n 变成换行
   function fmt(value) {
     return esc(value)
+      .replace(/【语音 (\d+)秒】(https?:\/\/[^\s<]+)/g,
+        '<span class="voice-msg">语音$1秒 <audio controls preload="none" src="$2"></audio></span>')
       .replace(/\[([^\]]+)\]/g, '<span class="todo">[$1]</span>')
       .replace(/\n/g, "<br>");
   }
