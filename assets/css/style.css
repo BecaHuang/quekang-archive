@@ -600,3 +600,7 @@ body:not([data-page="home"]) .content-wrap {
 
 .voice-msg{display:inline-flex;align-items:center;gap:6px;vertical-align:middle}
 .voice-msg audio{height:32px;width:220px;max-width:60vw}
+
+.expr-img{height:64px;width:auto;vertical-align:middle;border-radius:6px}
+.room-img{max-width:min(320px,80vw);max-height:320px;width:auto;height:auto;vertical-align:middle;border-radius:8px}
+.room-video{max-width:min(360px,85vw);max-height:360px;vertical-align:middle;border-radius:8px;background:#000}

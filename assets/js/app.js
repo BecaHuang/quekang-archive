@@ -30,6 +30,12 @@
     return esc(value)
       .replace(/【语音 (\d+)秒】(https?:\/\/[^\s<]+)/g,
         '<span class="voice-msg">语音$1秒 <audio controls preload="none" src="$2"></audio></span>')
+      .replace(/【表情图】(https?:\/\/[^\s<]+)/g,
+        '<img class="expr-img" src="$1" alt="表情图" loading="lazy">')
+      .replace(/【图片】(https?:\/\/[^\s<]+)/g,
+        '<a href="$1" target="_blank" rel="noopener noreferrer"><img class="room-img" src="$1" alt="图片" loading="lazy"></a>')
+      .replace(/【视频 (\d+)秒】(https?:\/\/[^\s<]+)/g,
+        '<span class="voice-msg">视频$1秒 <video class="room-video" controls preload="none" src="$2"></video></span>')
       .replace(/\[([^\]]+)\]/g, '<span class="todo">[$1]</span>')
       .replace(/\n/g, "<br>");
   }
