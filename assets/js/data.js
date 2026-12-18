@@ -154,6 +154,102 @@ window.SITE_DATA = {
   */
   timeline: [
     {
+      date: "2025.04.09",
+      title: "康楚翊在阙佳慧口袋房间发言（61条）",
+      desc: "康楚翊当天在阙佳慧口袋房间共发言61条（00:55:11–19:11:10），以下为全部发言原文；阙佳慧直接回复康楚翊的1条一并按时间插入。来源：阙佳慧口袋房间导出记录（2026-12-18导出）。\n00:55:11 康楚翊：拜拜\n12:39:06 康楚翊：泥嚎！\n12:39:12 康楚翊：【表情图】https://source.48.cn/2024/0429/000x1adrnzattqf38iy649gv4zw.png\n12:45:34 康楚翊：你们嚎😎\n12:46:02 康楚翊：你们在干什么\n12:46:06 康楚翊：不回\n12:46:11 康楚翊：玩玩\n12:46:20 康楚翊：👀\n12:46:48 康楚翊：来！来财！\n12:46:57 康楚翊：xie教吗\n12:47:00 康楚翊：哦\n12:47:02 康楚翊：不拿\n12:47:52 康楚翊：我还没起呢！🙁\n12:47:55 康楚翊：哼\n12:48:01 康楚翊：回复是莱不是菜🍍「我也串来了回不去鸟」：不许\n12:48:06 康楚翊：❌\n12:48:20 康楚翊：回复SNH48-阙佳慧「可以一直在这里 我们都素好人捏」：你起开\n12:48:32 康楚翊：我是康楚翊 我不允许你们不回去\n12:48:41 康楚翊：回复不会爆炸的鸡米花女王「我也允许不回去」：宝宝！啊啊啊啊啊\n12:48:50 康楚翊：不干了\n12:49:06 康楚翊：我就喜欢在阙佳慧这里\n12:49:07 康楚翊：嘻嘻嘻\n12:49:13 康楚翊：我也喜欢小灰灰\n12:49:20 康楚翊：我要和小灰灰玩\n12:49:32 康楚翊：回复SNH48-阙佳慧「这么喜欢下去帮我拿外卖。」：我还没起床\n12:49:50 康楚翊：回复烤糊的面包片🍞「送给 阙佳慧 1个荧光棒-HII」：谢谢面包片的荧光棒\n12:49:53 康楚翊：啊哈哈哈哈哈哈！\n12:50:02 康楚翊：替qjh谢\n12:50:09 康楚翊：拜拜\n12:50:11 康楚翊：什么意思\n12:50:13 康楚翊：鸡米花\n12:50:18 康楚翊：什么意思 菜菜\n12:50:20 康楚翊：回家！\n12:50:29 康楚翊：我和你们生气 哼哼\n12:50:46 康楚翊：芋头！\n12:50:57 康楚翊：回复是莱不是菜🍍「菜菜是什么。。。」：莱莱啊哈哈哈哈哈！\n12:51:01 康楚翊：宝宝！\n12:51:03 康楚翊：回家！\n12:51:12 康楚翊：不干了！\n12:51:28 康楚翊：啊哈哈哈哈哈哈哈\n12:51:35 康楚翊：【语音 3秒】https://nim-nosdn.netease.im/NDA5MzEwOA==/bmltYV8zMDAzNzMzNDg0OTdfMTc0NDE3MzgxMDM1M184NTc1YWM5YS1hYzM2LTQxODctYWMwZC1jNzUwMDYzZWU0Njc=\n12:51:42 康楚翊：【语音 6秒】https://nim-nosdn.netease.im/NDA5MzEwOA==/bmltYV8zMDAzNzMzNDg0OTdfMTc0NDE3MzgxMDM1M19kZTc4MDI4NS05MDJiLTRiZTEtYjU1Mi03NjI2ZTVhMjUzZGU=\n12:51:47 康楚翊：【语音 3秒】https://nim-nosdn.netease.im/NDA5MzEwOA==/bmltYV8zMDAzNzMzNDg0OTdfMTc0NDE3MzgxMDM1M19jYzllZTIzYy1jODViLTQxYTgtYjNkYi02YTRiM2Y5Y2YyN2U=\n12:52:06 康楚翊：回复任性的胡萝卜「加推加推」：？你？\n12:52:07 阙佳慧：回复SNH48-康楚翊「莱莱啊哈哈哈哈哈！」：如果我非要叫菜菜呢。不管了。\n12:52:19 康楚翊：【语音 3秒】https://nim-nosdn.netease.im/NDA5MzEwOA==/bmltYV8zMDAzNzMzNDg0OTdfMTc0NDE3MzgxMDM1M180ZjY4ODUyYS0zM2I2LTRmYWYtOTJjZS03NjIwYTUwOGEzMTU=\n12:52:22 康楚翊：【语音 3秒】https://nim-nosdn.netease.im/NDA5MzEwOA==/bmltYV8zMDAzNzMzNDg0OTdfMTc0NDE3MzgxMDM1M18xOGFjZTAzNC04NjA5LTQ5MDAtYTNjOC1kMTA0ZmJkNmMyMmQ=\n12:52:26 康楚翊：【语音 3秒】https://nim-nosdn.netease.im/NDA5MzEwOA==/bmltYV8zMDAzNzMzNDg0OTdfMTc0NDE3MzgxMDM1M19hMjJjMjM5OC0yYjQyLTQ3ZDMtYTA0Yy0yZWI5NzEwNmY3MDQ=\n12:55:23 康楚翊：【语音 2秒】https://nim-nosdn.netease.im/NDA5MzEwOA==/bmltYV8zMDAzNzMzNDg0OTdfMTc0NDE3NDQwMDYwOF9lYTQ0YWNmNS1mNGQ5LTQwYWQtODQ5NS0xMTNkYzNkOWRhYTc=\n12:55:27 康楚翊：【语音 2秒】https://nim-nosdn.netease.im/NDA5MzEwOA==/bmltYV8zMDAzNzMzNDg0OTdfMTc0NDE3NDQwMDYwOF9mMmFjMzE2Yi04YTNhLTQ2MzktODM1OS0zNzc4NGI4OTVmMGQ=\n12:55:41 康楚翊：【语音 3秒】https://nim-nosdn.netease.im/NDA5MzEwOA==/bmltYV8zMDAzNzMzNDg0OTdfMTc0NDE3NDQwMDYwOF8xYzhjZTJjMS00ZmI4LTQ1MjQtOWFjNi03MGE4ZGJmNzQ2YmY=\n12:55:47 康楚翊：【语音 3秒】https://nim-nosdn.netease.im/NDA5MzEwOA==/bmltYV8zMDAzNzMzNDg0OTdfMTc0NDE3NDQwMDYwOF8xOTVmZWMzNi0xMGJjLTRmMGItODhiMi05ZDhiMTE4YjNjZDQ=\n12:56:01 康楚翊：【语音 4秒】https://nim-nosdn.netease.im/NDA5MzEwOA==/bmltYV8zMDAzNzMzNDg0OTdfMTc0NDE3NDQwMDYwOF9lYjA5OGNiOS1jN2M5LTQyZTMtODc5Ni00M2M1ZjUwZThiNDM=\n12:56:14 康楚翊：【语音 3秒】https://nim-nosdn.netease.im/NDA5MzEwOA==/bmltYV8zMDAzNzMzNDg0OTdfMTc0NDE3NDQwMDYwN19kOTM4YWZkYy1hOTZlLTRjMWYtOGJjMy1hYjY2NjIyZmRmYjk=\n12:56:46 康楚翊：【语音 3秒】https://nim-nosdn.netease.im/NDA5MzEwOA==/bmltYV8zMDAzNzMzNDg0OTdfMTc0NDE3NDU3MzY5MF9mNGMyNDZmNy0xMGNjLTQwYzMtODYzYS00NmMzMTRiZTlkODc=\n12:56:51 康楚翊：【语音 4秒】https://nim-nosdn.netease.im/NDA5MzEwOA==/bmltYV8zMDAzNzMzNDg0OTdfMTc0NDE3NDU3MzY5MF9jNTc4MDkxMS1lNDFhLTRhNjItODI2Ni0yZWFjZjY1MThiZTU=\n12:56:59 康楚翊：【语音 5秒】https://nim-nosdn.netease.im/NDA5MzEwOA==/bmltYV8zMDAzNzMzNDg0OTdfMTc0NDE3NDU3MzY5MF9jNTIxMjUyOC1mZDliLTRmYTItYTM2Ny00ODUwYWVhZGQ5ZTc=\n12:57:09 康楚翊：【语音 4秒】https://nim-nosdn.netease.im/NDA5MzEwOA==/bmltYV8zMDAzNzMzNDg0OTdfMTc0NDE3NDU3MzY5MF80MDM4NDk1ZS1hZTVmLTQxZjAtOTc0OC0zODgzN2ZjZTA0NWM=\n13:10:42 康楚翊：听说我宝宝在你这里\n13:10:45 康楚翊：回复是莱不是菜🍍「快吃吧」：？\n13:10:47 康楚翊：伤心\n19:11:10 康楚翊：你好。",
+      view: "both",
+      tags: ["口袋房间", "康楚翊发言", "阙佳慧房间"],
+      link: ""
+    },
+    {
+      date: "2025.04.10",
+      title: "康楚翊在阙佳慧口袋房间发言（17条）",
+      desc: "康楚翊当天在阙佳慧口袋房间共发言17条（04:20:09–05:53:10），以下为全部发言原文；阙佳慧直接回复康楚翊的0条一并按时间插入。来源：阙佳慧口袋房间导出记录（2026-12-18导出）。\n04:20:09 康楚翊：回复SNH48-阙佳慧「鱼肚」：鱼缸不我宝宝吗？\n04:20:19 康楚翊：抢人啊\n04:20:30 康楚翊：回复美味鱼肚「对不起🧎」：？\n04:20:43 康楚翊：回复SNH48-阙佳慧「等着吧迟早给她发出来」：不许😀\n04:21:28 康楚翊：yes\n04:21:33 康楚翊：我在回翻牌\n04:21:37 康楚翊：来看看\n04:21:39 康楚翊：再见\n04:21:46 康楚翊：被我逮到的宝宝们\n04:22:10 康楚翊：耗自尾汁\n04:22:12 康楚翊：好好反思\n04:22:14 康楚翊：好的\n04:22:16 康楚翊：晚安\n05:52:50 康楚翊：呵呵\n05:53:03 康楚翊：早\n05:53:09 康楚翊：你也回到这么晚\n05:53:10 康楚翊：嘻嘻",
+      view: "both",
+      tags: ["口袋房间", "康楚翊发言", "阙佳慧房间"],
+      link: ""
+    },
+    {
+      date: "2025.04.11",
+      title: "康楚翊在阙佳慧口袋房间发言（1条）",
+      desc: "康楚翊当天在阙佳慧口袋房间共发言1条（16:22:59–16:22:59），以下为全部发言原文；阙佳慧直接回复康楚翊的0条一并按时间插入。来源：阙佳慧口袋房间导出记录（2026-12-18导出）。\n16:22:59 康楚翊：qjh你好👋",
+      view: "both",
+      tags: ["口袋房间", "康楚翊发言", "阙佳慧房间"],
+      link: ""
+    },
+    {
+      date: "2025.04.12",
+      title: "康楚翊在阙佳慧口袋房间发言（2条）",
+      desc: "康楚翊当天在阙佳慧口袋房间共发言2条（18:33:09–19:45:39），以下为全部发言原文；阙佳慧直接回复康楚翊的0条一并按时间插入。来源：阙佳慧口袋房间导出记录（2026-12-18导出）。\n18:33:09 康楚翊：柯南叫为什么\n19:45:39 康楚翊：大姐",
+      view: "both",
+      tags: ["口袋房间", "康楚翊发言", "阙佳慧房间"],
+      link: ""
+    },
+    {
+      date: "2025.04.14",
+      title: "康楚翊在阙佳慧口袋房间发言（76条）",
+      desc: "康楚翊当天在阙佳慧口袋房间共发言76条（00:56:38–22:22:52），以下为全部发言原文；阙佳慧直接回复康楚翊的0条一并按时间插入。来源：阙佳慧口袋房间导出记录（2026-12-18导出）。\n00:56:38 康楚翊：？\n00:56:42 康楚翊：前来吃瓜\n00:56:46 康楚翊：放个👂\n00:57:49 康楚翊：【语音 5秒】https://nim-nosdn.netease.im/NDA5MzEwOA==/bmltYV8zMDAzNzMzNDg0OTdfMTc0NDU0MTEzMjczNF81ZGE4ZGNiYi03OTY0LTQyYzUtODU3Mi1lMWQ1NGY4YjgzNGM=\n00:58:31 康楚翊：【语音 3秒】https://nim-nosdn.netease.im/NDA5MzEwOA==/bmltYV8zMDAzNzMzNDg0OTdfMTc0NDU2MzQ2ODY0N19iNDVlY2QxZi1hZWIxLTRkOWYtOTFiOS1iMmE2YzZkYjhjYTM=\n00:59:09 康楚翊：6\n00:59:22 康楚翊：【语音 4秒】https://nim-nosdn.netease.im/NDA5MzEwOA==/bmltYV8zMDAzNzMzNDg0OTdfMTc0NDU2MzQ2ODY0N18yODYxNWExYS0zZjI3LTQ1MGItOWMwZS1mMmI4ODBjZGQ1Mjc=\n00:59:55 康楚翊：【语音 4秒】https://nim-nosdn.netease.im/NDA5MzEwOA==/bmltYV8zMDAzNzMzNDg0OTdfMTc0NDU2MzQ2ODY0N18xZWM3N2YzOC1kMTZhLTQ1ZTAtODZlOS04NTA0NWM4NmIyNzk=\n01:00:59 康楚翊：？\n01:01:09 康楚翊：大哥大姐们\n01:01:23 康楚翊：现在是你们家老阙在我房间骚扰我\n01:01:45 康楚翊：👎\n01:02:07 康楚翊：别惹毛我\n01:02:12 康楚翊：一会儿撕票了\n01:02:14 康楚翊：啊哈哈哈哈哈哈哈哈哈哈\n01:02:19 康楚翊：【表情图】https://source.48.cn/2024/1028/000xy68y4369znn1k7b13e23kjk.png\n01:02:43 康楚翊：【图片】https://nim-nosdn.netease.im/NDA5MzEwOA==/bmltYV8zMDAzNzMzNDg0OTdfMTc0NDU2MzQ2ODY0N180Mjg0MTc3Yy04NDc4LTRhOGEtOGFkOC03NTkyZTg3ZjYyNDc=\n01:02:44 康楚翊：哦\n01:02:48 康楚翊：等着吧都\n01:03:06 康楚翊：难磕\n01:03:16 康楚翊：最难磕的一对哈\n01:03:30 康楚翊：回复lend_a_pen「kcy 手好短啊」：？\n01:03:40 康楚翊：我有点那个了\n01:03:49 康楚翊：回复秋啊粥啊（只爱小灰版）「我宝宝后脑勺也好可爱」：？啥波一\n01:04:34 康楚翊：你宝宝是我粉丝放弃吧红毛\n01:04:38 康楚翊：啧啧啧\n01:04:53 康楚翊：她在录她的视频翻牌\n01:04:57 康楚翊：翻完我就撕票\n01:05:01 康楚翊：🥰\n01:05:26 康楚翊：不给\n01:05:35 康楚翊：我自己看看得了\n01:05:37 康楚翊：少破防\n01:05:44 康楚翊：【表情图】https://source.48.cn/2024/0429/000xs8r2f21913orad386f7alsu.png\n01:06:04 康楚翊：不甜\n01:06:16 康楚翊：最鹅心的一对\n01:06:21 康楚翊：【表情图】https://source.48.cn/2024/0429/000x1adrnzattqf38iy649gv4zw.png\n01:06:45 康楚翊：谁理你\n01:07:37 康楚翊：qjh装\n01:07:39 康楚翊：别太爱哈\n01:07:44 康楚翊：【表情图】https://source.48.cn/2024/0429/000x5pw1eq9pngbpovh17g8k53r.png\n01:07:53 康楚翊：又装\n01:08:10 康楚翊：【语音 3秒】https://nim-nosdn.netease.im/NDA5MzEwOA==/bmltYV8zMDAzNzMzNDg0OTdfMTc0NDU2MzQ2ODY0N18wMDU0ZWIyZS0wYWE4LTRlZTItODM5ZS01MGQ3ZTZhMTVhZjM=\n01:08:25 康楚翊：【语音 6秒】https://nim-nosdn.netease.im/NDA5MzEwOA==/bmltYV8zMDAzNzMzNDg0OTdfMTc0NDU2MzQ2ODY0N19mOWVhYzlhYS1kMmU3LTQ4ZGQtYmE3NC0xNmMzMTg0MTUyNzI=\n01:08:37 康楚翊：【语音 4秒】https://nim-nosdn.netease.im/NDA5MzEwOA==/bmltYV8zMDAzNzMzNDg0OTdfMTc0NDU2MzQ2ODY0N19lNTI3ZDVmZi1lYmUyLTQyZDUtYTdkZS01MGU1NWJmZjA1NmM=\n01:09:16 康楚翊：【语音 5秒】https://nim-nosdn.netease.im/NDA5MzEwOA==/bmltYV8zMDAzNzMzNDg0OTdfMTc0NDU2MzQ2ODY0N19iZWU4ZjhjNC1hYTc0LTQ0MjEtYTBjNS1iNjAyMjQ2YzNjYzk=\n01:09:21 康楚翊：【语音 4秒】https://nim-nosdn.netease.im/NDA5MzEwOA==/bmltYV8zMDAzNzMzNDg0OTdfMTc0NDU2MzQ2ODY0Nl84ZmY5NTZmMi03NDcyLTQwNWItOTUxNy1hMzg5MGUyNmI0Y2I=\n01:10:01 康楚翊：谁理你\n01:10:03 康楚翊：回你的\n01:10:08 康楚翊：我玩一会儿\n01:10:10 康楚翊：【表情图】https://source.48.cn/2024/0429/000xs8r2f21913orad386f7alsu.png\n01:11:04 康楚翊：【语音 5秒】https://nim-nosdn.netease.im/NDA5MzEwOA==/bmltYV8zMDAzNzMzNDg0OTdfMTc0NDU2MzQ2ODY0Nl84YWNlY2E1Yy1iODlhLTRiN2ItOTQ4OS1jNjNhZjg4NGViM2Q=\n01:11:13 康楚翊：【语音 8秒】https://nim-nosdn.netease.im/NDA5MzEwOA==/bmltYV8zMDAzNzMzNDg0OTdfMTc0NDU2NDI2NDM4NV9kY2I2OTNjNy1jOGFiLTRkZTItYjA5NC03NWM3NGRmMDVhM2I=\n01:11:29 康楚翊：【语音 5秒】https://nim-nosdn.netease.im/NDA5MzEwOA==/bmltYV8zMDAzNzMzNDg0OTdfMTc0NDU2NDI2NDM4NV9hMmMxNTFlYy02OGVhLTRiMGQtYjQ1MS03YmEzYmU2NmUwZTI=\n01:11:36 康楚翊：【语音 2秒】https://nim-nosdn.netease.im/NDA5MzEwOA==/bmltYV8zMDAzNzMzNDg0OTdfMTc0NDU2NDI2NDM4NV8zOTc0MGVlOC05NzNjLTQyYzQtYWFkOS1kMmYyYTM0MTc1Mzc=\n20:39:17 康楚翊：两个大聪明。\n20:39:52 康楚翊：我俩吃的都很少\n20:40:35 康楚翊：？\n20:40:50 康楚翊：我啥时候磕了\n20:40:53 康楚翊：能不能别造谣\n20:41:00 康楚翊：我只是说我俩吃的少罢了\n22:18:41 康楚翊：啧啧啧\n22:18:43 康楚翊：让我看看\n22:19:23 康楚翊：【调皮】\n22:19:25 康楚翊：【偷笑】\n22:19:28 康楚翊：【呲牙】\n22:19:32 康楚翊：啊哈哈哈哈哈哈！\n22:19:39 康楚翊：【语音 3秒】https://nim-nosdn.netease.im/NDA5MzEwOA==/bmltYV8zMDAzNzMzNDg0OTdfMTc0NDYzODQ4ODAwMF8yYjM3N2E2Ny0yNDI1LTRmNTktODE0Yi1hMTZlZDk3NWEzZGQ=\n22:19:54 康楚翊：啧啧啧\n22:19:57 康楚翊：【害羞】\n22:21:20 康楚翊：？\n22:21:23 康楚翊：怎么回事\n22:21:28 康楚翊：该回家的回家！\n22:21:37 康楚翊：都回家！\n22:22:42 康楚翊：快点！\n22:22:44 康楚翊：回家！\n22:22:52 康楚翊：我走了",
+      view: "both",
+      tags: ["口袋房间", "康楚翊发言", "阙佳慧房间"],
+      link: ""
+    },
+    {
+      date: "2025.04.20",
+      title: "康楚翊在阙佳慧口袋房间发言（62条）",
+      desc: "康楚翊当天在阙佳慧口袋房间共发言62条（01:12:44–01:25:38），以下为全部发言原文；阙佳慧直接回复康楚翊的0条一并按时间插入。来源：阙佳慧口袋房间导出记录（2026-12-18导出）。\n01:12:44 康楚翊：干啥呢你在？\n01:12:46 康楚翊：大姐\n01:12:47 康楚翊：？\n01:12:59 康楚翊：在哪呢qjh\n01:13:09 康楚翊：什么声音\n01:13:18 康楚翊：怎么感觉你在外面呢\n01:13:20 康楚翊：笑死\n01:13:25 康楚翊：神经啊\n01:13:27 康楚翊：滚\n01:13:32 康楚翊：我也是灰家军\n01:13:38 康楚翊：凭什么我不能进来\n01:13:42 康楚翊：你在房间吗\n01:13:43 康楚翊：？\n01:13:45 康楚翊：你先说\n01:13:48 康楚翊：问你\n01:13:50 康楚翊：在不在\n01:13:55 康楚翊：你在哪\n01:14:02 康楚翊：【表情图】https://source.48.cn/2024/1028/000xy155tgvev545fn9jf8xk191.png\n01:14:04 康楚翊：？\n01:14:55 康楚翊：灰指甲\n01:15:16 康楚翊：回复小火车（鸭鸭饭头版「kcy为阙佳慧的作品打出了9999分」：？\n01:15:42 康楚翊：滚\n01:16:08 康楚翊：回复D7快滚(滚滚)「送给 阙佳慧 1个荧光棒-HII」：？\n01:16:52 康楚翊：回复阿瑾「kcy这是你饭头嘛 怎么给我家宝宝送了个荧光棒啊」：滚\n01:17:33 康楚翊：回复萌萌哒口粮「kcy破防了」：你也滚\n01:17:50 康楚翊：回复秋啊粥啊（只爱小灰版）「kcy别破防了」：你仨一起\n01:18:31 康楚翊：回复小可不是塔可「康楚翊又不带我！」：你也滚\n01:18:49 康楚翊：发电\n01:19:01 康楚翊：都滚\n01:19:32 康楚翊：我wx让她滚了\n01:19:35 康楚翊：。\n01:19:48 康楚翊：回复阿瑾「你让我宝滚啊大姐 道反天罡」：爬开\n01:20:11 康楚翊：滚\n01:20:15 康楚翊：凭什么\n01:20:17 康楚翊：凭什么\n01:20:18 康楚翊：凭什么\n01:20:19 康楚翊：凭什么\n01:20:21 康楚翊：凭什么\n01:20:26 康楚翊：凭什么\n01:20:32 康楚翊：滚\n01:20:38 康楚翊：都滚\n01:20:40 康楚翊：【表情图】https://source.48.cn/2024/0429/000x56t8lum878uyxm73fcyvupq.png\n01:20:49 康楚翊：记得回去告诉我大姐\n01:20:50 康楚翊：滚\n01:20:58 康楚翊：【表情图】https://source.48.cn/2024/0429/000x0ulv6na7w8w67cidc9oq7u4.png\n01:21:09 康楚翊：回复SNH48-蒋夏羽「kcy别跟我家劳灰私联🙄」：你跟着一起滚\n01:21:29 康楚翊：全都滚\n01:22:09 康楚翊：没有啊\n01:22:12 康楚翊：啊哈哈哈哈哈哈哈\n01:22:35 康楚翊：滚\n01:22:40 康楚翊：【表情图】https://source.48.cn/2024/0429/000x306zhe4ifj6rgpl1qbabejq.png\n01:23:53 康楚翊：回复阿瑾「kcy你出去好么」：你很牛吗\n01:24:03 康楚翊：【表情图】https://source.48.cn/2021/0804/000xecxeinzeufz8syarf440cud.png\n01:24:05 康楚翊：【表情图】https://source.48.cn/2021/0804/000xecxeinzeufz8syarf440cud.png\n01:24:24 康楚翊：我没破防！！！\n01:24:38 康楚翊：不回\n01:24:47 康楚翊：因为你不告诉我\n01:24:53 康楚翊：喝喝\n01:24:56 康楚翊：没事\n01:25:03 康楚翊：开玩笑的\n01:25:37 康楚翊：谁理你\n01:25:38 康楚翊：大姐",
+      view: "both",
+      tags: ["口袋房间", "康楚翊发言", "阙佳慧房间"],
+      link: ""
+    },
+    {
+      date: "2025.04.21",
+      title: "康楚翊在阙佳慧口袋房间发言（71条）",
+      desc: "康楚翊当天在阙佳慧口袋房间共发言71条（11:05:13–18:49:49），以下为全部发言原文；阙佳慧直接回复康楚翊的0条一并按时间插入。来源：阙佳慧口袋房间导出记录（2026-12-18导出）。\n11:05:13 康楚翊：啊哈哈哈哈哈哈哈哈哈\n14:57:15 康楚翊：👀\n14:57:22 康楚翊：回复SNH48-冯雪「我要吃」：我要吃\n15:14:56 康楚翊：没藏你们宝宝\n15:15:06 康楚翊：现在不和你们的宝宝在一起\n15:15:12 康楚翊：我在外面呢\n15:15:16 康楚翊：【猪头】\n15:16:44 康楚翊：回复6w「哦 无人在意kcy」：？谁问你了\n15:16:53 康楚翊：回复秋啊粥啊（只爱小灰版）「好吧好吧，kcy出门在外要注意安全」：好的小如如\n15:17:36 康楚翊：那你就哭吧\n16:46:53 康楚翊：回复爱德华「kcy，我宝宝呢？」：她应该在睡觉吧或者在练舞\n16:46:55 康楚翊：估计\n16:47:00 康楚翊：因为我现在也找不到她\n16:47:08 康楚翊：应该在睡觉\n16:47:44 康楚翊：滚吧\n16:48:23 康楚翊：回复雕龙ʕ•̫͡•ʔ「送给 阙佳慧 1个冰美式」：？\n16:48:34 康楚翊：雕龙你别回来了\n16:49:08 康楚翊：回复雕龙ʕ•̫͡•ʔ「收到」：？哦\n16:51:10 康楚翊：哦\n16:52:22 康楚翊：对呀\n16:52:27 康楚翊：我也是小煤球\n16:52:56 康楚翊：回复小叶qaq🍃「那咱俩是同担【强】」：你也滚\n16:53:33 康楚翊：回复秋啊粥啊（只爱小灰版）「官方粉丝名是小灰机！kcy你在煤球啥」：？\n16:53:40 康楚翊：还不如小煤球\n16:53:52 康楚翊：甚至不如灰指甲\n16:53:54 康楚翊：【流汗】\n16:54:14 康楚翊：回复应如是鸭10032号「那kcy你的粉丝名是啥」：这都不知道 还敢来问我？\n16:54:47 康楚翊：我意见很大的\n16:55:22 康楚翊：我不知道🤷‍♀️\n16:55:25 康楚翊：但是我开心\n16:55:26 康楚翊：嘻嘻\n16:55:29 康楚翊：【表情图】https://source.48.cn/2024/1028/000xqbj765x61266uhd6tjxk5sx.png\n16:56:00 康楚翊：现在粉丝名还能改不\n16:56:15 康楚翊：我的粉丝名以后叫翊家人\n16:56:17 康楚翊：啊哈哈哈哈哈哈哈哈\n16:56:20 康楚翊：太难听了\n16:58:36 康楚翊：【语音 6秒】https://nim-nosdn.netease.im/NDA5MzEwOA==/bmltYV8zMDAzNzMzNDg0OTdfMTc0NTE2ODE2NTk5OV9lMjE1M2ExYS1hNGJjLTQ5MjctODhlNS05OWFlOTFkNDZhZWQ=\n16:58:53 康楚翊：【语音 7秒】https://nim-nosdn.netease.im/NDA5MzEwOA==/bmltYV8zMDAzNzMzNDg0OTdfMTc0NTE2ODE2NTk5OV82ODFhNWY4Yy0yYmVlLTQ5OWItOGUyYy1kZmZkYjYyZTc0OWI=\n16:59:00 康楚翊：【语音 3秒】https://nim-nosdn.netease.im/NDA5MzEwOA==/bmltYV8zMDAzNzMzNDg0OTdfMTc0NTIyNTkzMzA5MF9jMjZiOGJlNi0wNjU5LTQ3NDctYjMxNS0wNDlhNzVjYzU0YTg=\n16:59:29 康楚翊：【语音 3秒】https://nim-nosdn.netease.im/NDA5MzEwOA==/bmltYV8zMDAzNzMzNDg0OTdfMTc0NTIyNTkzMzA5MF9mZTMyODIwNC04YTA3LTQwNTMtODU1ZS0yODE3YTQ5NzdjZTE=\n16:59:36 康楚翊：【语音 3秒】https://nim-nosdn.netease.im/NDA5MzEwOA==/bmltYV8zMDAzNzMzNDg0OTdfMTc0NTIyNTkzMzA5MF8wNzk0OTYyYi0wMTY5LTQ4MjktYWM3Zi1iOWRmMzg4NGJiZmQ=\n16:59:44 康楚翊：【语音 4秒】https://nim-nosdn.netease.im/NDA5MzEwOA==/bmltYV8zMDAzNzMzNDg0OTdfMTc0NTIyNTkzMzA5MF8yMzU5MWZjMy1mYzQzLTQ5M2YtYTljNy1mNjc0NjRjZTgxM2E=\n16:59:53 康楚翊：【语音 5秒】https://nim-nosdn.netease.im/NDA5MzEwOA==/bmltYV8zMDAzNzMzNDg0OTdfMTc0NTIyNTkzMzA5MF80MjVkOTI2MS1jYzljLTQ2YmEtYTkwOC1lZTY4Nzk2Mjc2MWY=\n18:00:15 康楚翊：你在干啥\n18:00:23 康楚翊：qjh\n18:00:44 康楚翊：好吧\n18:00:47 康楚翊：👀你\n18:00:56 康楚翊：想吃什么\n18:01:04 康楚翊：烧烤吃吗\n18:01:38 康楚翊：但感觉这附近没啥好吃的\n18:02:43 康楚翊：把那个蒲地兰吃了\n18:02:53 康楚翊：还感冒就吃感康\n18:02:55 康楚翊：【流汗】\n18:03:04 康楚翊：【语音 2秒】https://nim-nosdn.netease.im/NDA5MzEwOA==/bmltYV8zMDAzNzMzNDg0OTdfMTc0NTIyODMwMDEyMV9hMDcxMmU2ZC1kNDg2LTRiNzYtOTMxMC1hZDA4N2UxYzJmMmI=\n18:04:03 康楚翊：【语音 4秒】https://nim-nosdn.netease.im/NDA5MzEwOA==/bmltYV8zMDAzNzMzNDg0OTdfMTc0NTIyODMwMDEyMV80MDU3OWUwMi0zODBmLTQxZTctOTJmYy1mMjQ4NzdjMDNjZWM=\n18:04:49 康楚翊：【语音 3秒】https://nim-nosdn.netease.im/NDA5MzEwOA==/bmltYV8zMDAzNzMzNDg0OTdfMTc0NTIyODMwMDEyMV9kMDNkNDcwMS1iYmU3LTQ4ZWYtOGJhNi1hMjdjNjU1NzQ2ZGY=\n18:05:48 康楚翊：【语音 4秒】https://nim-nosdn.netease.im/NDA5MzEwOA==/bmltYV8zMDAzNzMzNDg0OTdfMTc0NTIyODMwMDEyMV84NjJiODE2OC04OWNlLTQ1OTgtOTc1Yy1hYTk1YjEyMDNiMTI=\n18:05:51 康楚翊：【猪头】\n18:05:53 康楚翊：【表情图】https://source.48.cn/2024/1028/000x3pz69p1cog4pgdtvn5p3w4r.png\n18:06:10 康楚翊：【语音 6秒】https://nim-nosdn.netease.im/NDA5MzEwOA==/bmltYV8zMDAzNzMzNDg0OTdfMTc0NTIyODMwMDEyMV81NDM3NTRiYy03ZWY1LTRmMTAtODBmNi1hYmU0MDU0N2JiOTg=\n18:07:01 康楚翊：【语音 9秒】https://nim-nosdn.netease.im/NDA5MzEwOA==/bmltYV8zMDAzNzMzNDg0OTdfMTc0NTIyODMwMDEyMV81NzExMjMxZC05MzdmLTRjMTAtYWJmNS1iNzNmYThmYjdkNWQ=\n18:07:14 康楚翊：【语音 4秒】https://nim-nosdn.netease.im/NDA5MzEwOA==/bmltYV8zMDAzNzMzNDg0OTdfMTc0NTIzMDAyMTE1NF9jMDAwNzA1OC0xYTBiLTQ3OWUtOTE0YS1hMjdjNGY2ZmJjMDk=\n18:07:29 康楚翊：【语音 4秒】https://nim-nosdn.netease.im/NDA5MzEwOA==/bmltYV8zMDAzNzMzNDg0OTdfMTc0NTIzMDAyMTE1NF9iYzZlMjRmMi0wNDA1LTRiNWMtOGRlOC1iNDkxM2VkOThjNTg=\n18:10:18 康楚翊：【视频 20秒】https://nim-nosdn.netease.im/NDA5MzEwOA==/bmltYV8zMDAzNzMzNDg0OTdfMTc0NTIzMDAyMTE1NF83YzQ0OTc4Ny03NmUyLTQ2MzgtODJjMS1mYjgwOWE0MjFjZTg=\n18:10:20 康楚翊：【语音 6秒】https://nim-nosdn.netease.im/NDA5MzEwOA==/bmltYV8zMDAzNzMzNDg0OTdfMTc0NTIzMDAyMTE1NF8wOTliYjY4YS0zNjAwLTQ0NTAtYTk5Yy04MTYzMTBhY2MwMWE=\n18:11:24 康楚翊：【语音 4秒】https://nim-nosdn.netease.im/NDA5MzEwOA==/bmltYV8zMDAzNzMzNDg0OTdfMTc0NTIzMDAyMTE1NF9iMDU0MDgyZS0xYWIyLTRjNmEtOTU3ZC1jNjc0N2ZiZmQxZGY=\n18:12:09 康楚翊：【语音 4秒】https://nim-nosdn.netease.im/NDA5MzEwOA==/bmltYV8zMDAzNzMzNDg0OTdfMTc0NTIzMDAyMTE1NF83NTQzMTNjNy0yNWM5LTQ5YmItODhmZS0xZjgyYTViMzI2NTg=\n18:13:31 康楚翊：回复阿瑾「kcy我该夸你还是骂你」：别破防了\n18:29:58 康楚翊：我也要吃\n18:30:03 康楚翊：讨厌\n18:49:49 康楚翊：凭什么不同意",
+      view: "both",
+      tags: ["口袋房间", "康楚翊发言", "阙佳慧房间"],
+      link: ""
+    },
+    {
+      date: "2025.04.23",
+      title: "康楚翊在阙佳慧口袋房间发言（25条）",
+      desc: "康楚翊当天在阙佳慧口袋房间共发言25条（14:39:21–14:49:11），以下为全部发言原文；阙佳慧直接回复康楚翊的0条一并按时间插入。来源：阙佳慧口袋房间导出记录（2026-12-18导出）。\n14:39:21 康楚翊：37\n14:43:46 康楚翊：jm48\n14:43:48 康楚翊：来了\n14:44:19 康楚翊：hyf破如防\n14:44:34 康楚翊：六百六十六\n14:44:38 康楚翊：🧂都不🧂了\n14:44:46 康楚翊：【表情图】https://source.48.cn/2024/0429/000x56t8lum878uyxm73fcyvupq.png\n14:45:20 康楚翊：有没有xff破防fo的\n14:45:26 康楚翊：我收\n14:45:33 康楚翊：回复小菲菲吖_0803ღ「kcy你说好的呢【可爱】【可爱】【可爱】」：我没说名字\n14:45:35 康楚翊：哇哈哈哈哈哈哈！\n14:45:52 康楚翊：0.1我收\n14:45:55 康楚翊：多了不要\n14:46:11 康楚翊：回复SNH48-阙佳慧「一个棒子收」：这集贵了\n14:46:48 康楚翊：都是gl你们\n14:47:10 康楚翊：【图片】https://nim-nosdn.netease.im/NDA5MzEwOA==/bmltYV8zMDAzNzMzNDg0OTdfMTc0NTM4NzE1MTU5N18wNTQ3OTEzMi05ODExLTRmMzUtYTA5Ny01NWE2NDY2NjFkNmE=\n14:47:38 康楚翊：啊哈哈哈哈哈哈哈哈\n14:47:47 康楚翊：我为什么不能有啊\n14:47:49 康楚翊：啊哈哈哈哈哈\n14:48:08 康楚翊：【图片】https://nim-nosdn.netease.im/NDA5MzEwOA==/bmltYV8zMDAzNzMzNDg0OTdfMTc0NTM4NzE1MTU5N181ZThhYjE1Yy0xN2NjLTQyNGMtOTJiZC1kMGUyYzliZGZlN2M=\n14:48:12 康楚翊：你们的招牌\n14:48:13 康楚翊：来了\n14:48:28 康楚翊：你们才是gl\n14:49:08 康楚翊：反弹\n14:49:11 康楚翊：回复秋啊粥啊（只爱小灰版）「三个人在惊呼老康nb」：why",
+      view: "both",
+      tags: ["口袋房间", "康楚翊发言", "阙佳慧房间"],
+      link: ""
+    },
+    {
+      date: "2025.04.28",
+      title: "康楚翊在阙佳慧口袋房间发言（66条）",
+      desc: "康楚翊当天在阙佳慧口袋房间共发言66条（00:32:32–19:25:39），以下为全部发言原文；阙佳慧直接回复康楚翊的1条一并按时间插入。来源：阙佳慧口袋房间导出记录（2026-12-18导出）。\n00:32:32 康楚翊：？\n00:32:35 康楚翊：能看到哦啊\n00:32:36 康楚翊：啊\n00:32:37 康楚翊：啊？\n00:32:40 康楚翊：【敲打】\n00:33:52 康楚翊：服了\n00:33:56 康楚翊：【冷汗】\n00:40:35 康楚翊：就坐\n00:40:38 康楚翊：【猪头】\n00:40:51 康楚翊：回复雕龙ʕ•̫͡•ʔ「qjh我替你揍红毛」：我先揍揍你好不好\n00:40:58 康楚翊：你们都谁啊\n00:41:02 康楚翊：【酷】\n00:41:14 康楚翊：回复秋啊粥啊（只爱小灰版）「我破防了呜呜呜呜呜呜呜都怪kcy」：你是她梦女嘛\n00:41:25 康楚翊：没有\n00:46:31 康楚翊：笑死\n00:47:57 康楚翊：回复小可不是塔可「康楚翊我宝宝是不是被你弄哭了（」：神经啊【流汗】\n00:48:55 康楚翊：我也要哭了呜呜\n00:49:30 康楚翊：背着镜头偷哭\n02:31:49 康楚翊：喝喝\n02:32:11 康楚翊：回复秋啊粥啊（只爱小灰版）「kcy一边玩去」：你二婚我也去当花童\n02:32:20 康楚翊：【爱情】\n02:32:44 康楚翊：啧啧啧\n02:32:57 康楚翊：红毛又和谁养猫看海在一起啊\n02:33:01 康楚翊：【表情图】https://source.48.cn/2024/1028/000x3pz69p1cog4pgdtvn5p3w4r.png\n02:33:08 康楚翊：一会儿回家\n02:33:15 康楚翊：回复秋啊粥啊（只爱小灰版）「昨天我求爷爷告奶奶给你澄清」：谢谢你红毛\n02:33:22 康楚翊：你是一个善良的红毛\n02:33:30 康楚翊：回复秋啊粥啊（只爱小灰版）「和我初恋不行吗【菜刀】」：那你怎么二婚\n02:33:45 康楚翊：红毛我允许你骑鬼火\n19:03:07 康楚翊：谁能告诉我qjh去哪了【抓狂】\n19:05:11 康楚翊：应该在排练吧\n19:05:25 康楚翊：刚她给我打了电话没接着【敲打】\n19:05:37 康楚翊：现在不鸟我了估计在忙吧\n19:05:43 康楚翊：【衰】\n19:06:46 康楚翊：我要买qjh机器人了\n19:06:47 康楚翊：【敲打】\n19:07:03 康楚翊：啊啊啊啊啊\n19:07:14 康楚翊：不爱哈\n19:07:18 康楚翊：男科\n19:09:22 康楚翊：太难磕了\n19:09:24 康楚翊：【敲打】\n19:09:49 康楚翊：好的👌\n19:11:42 康楚翊：送给阙佳慧一个用爱发电\n19:17:30 阙佳慧：回复SNH48-康楚翊「送给阙佳慧一个用爱发电」：建议转我\n19:18:03 康楚翊：没事\n19:18:16 康楚翊：wx先回了\n19:18:22 康楚翊：回复小菲菲吖_0803ღ「谁有kcy机器人」：？\n19:18:28 康楚翊：我机器人能看到什么\n19:19:03 康楚翊：我没去别人房间啊\n19:19:11 康楚翊：除了qjh房间\n19:19:27 康楚翊：下周给qjh刷发电\n19:19:50 康楚翊：假的\n19:19:52 康楚翊：【调皮】\n19:20:40 康楚翊：舍得啊\n19:21:03 康楚翊：但是能不能赚到2k都是问题\n19:21:07 康楚翊：【擦汗】\n19:21:52 康楚翊：啥时候体现啊\n19:22:08 康楚翊：会提但是不知道啥时候提\n19:22:23 康楚翊：回复003号小行星（小何）「抖音评论也看得到」：？\n19:22:27 康楚翊：哇\n19:23:46 康楚翊：啊啊啊啊\n19:23:48 康楚翊：太吓人了\n19:24:01 康楚翊：那完了我打错字撤回也能看到\n19:24:13 康楚翊：别人不会觉得我是个丈育吧\n19:24:19 康楚翊：【惊恐】\n19:24:53 康楚翊：回复SNH48-阙佳慧「月初提吧」：不是月底提吗\n19:25:39 康楚翊：行",
+      view: "both",
+      tags: ["口袋房间", "康楚翊发言", "阙佳慧房间"],
+      link: ""
+    },
+    {
+      date: "2025.04.29",
+      title: "康楚翊在阙佳慧口袋房间发言（59条）",
+      desc: "康楚翊当天在阙佳慧口袋房间共发言59条（03:19:24–23:55:06），以下为全部发言原文；阙佳慧直接回复康楚翊的0条一并按时间插入。来源：阙佳慧口袋房间导出记录（2026-12-18导出）。\n03:19:24 康楚翊：喝喝\n03:20:20 康楚翊：我说你要那个干啥\n03:20:24 康楚翊：【流汗】\n03:22:02 康楚翊：我把票都投给你了\n03:22:09 康楚翊：我还在扒舞\n03:22:15 康楚翊：没时间睡觉了\n03:22:17 康楚翊：【敲打】\n03:22:34 康楚翊：给你们\n03:22:59 康楚翊：好了\n03:23:06 康楚翊：阅后即焚\n14:46:30 康楚翊：👀\n14:46:33 康楚翊：求原谅\n14:48:24 康楚翊：我睡觉睡太死了没回wx🤦‍♀️\n14:49:50 康楚翊：灰灰【大哭】\n14:50:50 康楚翊：再也不睡觉了【大哭】\n14:51:47 康楚翊：回复去油五花「烙灰已经和小雪甜甜蜜蜜去了，kcy真不熟」：去去去\n14:53:02 康楚翊：不理我了\n14:53:04 康楚翊：完了\n14:53:06 康楚翊：【敲打】\n14:54:03 康楚翊：不是\n14:54:07 康楚翊：她wx也不理\n14:54:20 康楚翊：王荡了\n14:55:16 康楚翊：应该吧\n14:55:19 康楚翊：【敲打】\n14:55:27 康楚翊：废话我当然不打扰她了\n14:55:27 康楚翊：hh\n14:57:34 康楚翊：啊哈哈哈哈哈\n14:59:19 康楚翊：没关系\n14:59:27 康楚翊：就算她身边女人再多\n14:59:36 康楚翊：在我心里她永远第一\n15:03:17 康楚翊：可就算沧海桑田 初心不变～\n15:03:21 康楚翊：呵呵不闹了\n15:03:23 康楚翊：拜拜\n15:03:24 康楚翊：男科\n15:04:14 康楚翊：你宝宝现在在忙呢\n15:04:19 康楚翊：一会儿上线\n15:04:20 康楚翊：拜拜\n15:12:43 康楚翊：ttl\n15:13:15 康楚翊：因为我是龙家军🔥🔥🔥\n23:48:27 康楚翊：哎哟我\n23:48:30 康楚翊：吃药没\n23:48:58 康楚翊：就是\n23:49:09 康楚翊：我们劳灰不喝🍷\n23:49:31 康楚翊：今天你早点睡觉\n23:51:31 康楚翊：？\n23:51:32 康楚翊：打死你\n23:51:46 康楚翊：别乱吃qjh\n23:53:02 康楚翊：回复为偶像而奋斗（沸羊羊版）「送给 阙佳慧 1个玫瑰花」：你好麻麻\n23:53:04 康楚翊：见面了\n23:53:21 康楚翊：这我宝宝\n23:53:24 康楚翊：哈哈哈哈哈哈哈\n23:53:30 康楚翊：不\n23:53:33 康楚翊：不\n23:53:38 康楚翊：想牢灰\n23:53:39 康楚翊：sj\n23:53:53 康楚翊：回复为偶像而奋斗（沸羊羊版）「kcy出去」：？我伤心了\n23:53:54 康楚翊：拜拜\n23:55:03 康楚翊：【图片】https://nim-nosdn.netease.im/NDA5MzEwOA==/bmltYV8zMDAzNzMzNDg0OTdfMTc0NTk0MTgxODY2NV9jYjAwNjIyNy04NzU1LTQ4NGYtODkxYy1mZDY3YTNjMjBkYjQ=\n23:55:06 康楚翊：等着",
+      view: "both",
+      tags: ["口袋房间", "康楚翊发言", "阙佳慧房间"],
+      link: ""
+    },
+    {
+      date: "2025.05.02",
+      title: "康楚翊在阙佳慧口袋房间发言（6条）",
+      desc: "康楚翊当天在阙佳慧口袋房间共发言6条（15:06:14–15:11:14），以下为全部发言原文；阙佳慧直接回复康楚翊的0条一并按时间插入。来源：阙佳慧口袋房间导出记录（2026-12-18导出）。\n15:06:14 康楚翊：【图片】https://nim-nosdn.netease.im/NDA5MzEwOA==/bmltYV8zMDAzNzMzNDg0OTdfMTc0NjE2NTE0MzkwM18zN2NmNWE0Ny1kMGZlLTRmYWYtYWZiMC1jMGFlMWRhNjJhYTQ=\n15:06:21 康楚翊：给你带了麦当当\n15:06:23 康楚翊：不用谢。\n15:11:05 康楚翊：喝喝。\n15:11:12 康楚翊：回去让她给你们营业\n15:11:14 康楚翊：m",
+      view: "both",
+      tags: ["口袋房间", "康楚翊发言", "阙佳慧房间"],
+      link: ""
+    },
+    {
+      date: "2025.05.14",
+      title: "康楚翊在阙佳慧口袋房间发言（4条）",
+      desc: "康楚翊当天在阙佳慧口袋房间共发言4条（01:47:46–01:48:46），以下为全部发言原文；阙佳慧直接回复康楚翊的0条一并按时间插入。来源：阙佳慧口袋房间导出记录（2026-12-18导出）。\n01:47:46 康楚翊：假发看得我眼睛流产了\n01:48:28 康楚翊：算了吧\n01:48:34 康楚翊：她现在这个穿搭\n01:48:46 康楚翊：我一般半夜在路上碰到都得一把糯米",
+      view: "both",
+      tags: ["口袋房间", "康楚翊发言", "阙佳慧房间"],
+      link: ""
+    },
+    {
       date: "2025.05.31",
       title: "口袋直播“今天也爱我嘛”",
       desc: "口袋 48 直播合集里的一段：2025 年 5 月 31 日的直播中能听到情侣亲嘴的声音，合集标记为“今天也爱我嘛”；开头老康凑过去亲了一口，老灰冷静下来。",
@@ -163,6 +259,118 @@ window.SITE_DATA = {
       video: "https://www.bilibili.com/video/BV1kXEgzaENL/?p=19",
     },
     {
+      date: "2025.06.02",
+      title: "康楚翊在阙佳慧口袋房间发言（7条）",
+      desc: "康楚翊当天在阙佳慧口袋房间共发言7条（03:53:40–03:58:37），以下为全部发言原文；阙佳慧直接回复康楚翊的0条一并按时间插入。来源：阙佳慧口袋房间导出记录（2026-12-18导出）。\n03:53:40 康楚翊：【语音 3秒】https://kd48-nosdn.yunxinsvr.com/NDA5MzEwOA==/bmltYV8zMDAzNzMzNDg0OTdfMTc0ODc4ODQ5OTkxMF85NjU2NWIwNS0wZjdmLTQ5NjYtOGI4MS0xMjViODllZDkwYTM=\n03:53:47 康楚翊：【语音 5秒】https://kd48-nosdn.yunxinsvr.com/NDA5MzEwOA==/bmltYV8zMDAzNzMzNDg0OTdfMTc0ODgwNzYyMDYyNl8wMDczZjMxMC03MmVkLTQ0NTgtOGVhYy1iNWNiZjlhZjI5Y2I=\n03:54:31 康楚翊：六百六十六qjh\n03:54:38 康楚翊：把手机熬走了\n03:58:26 康楚翊：能听到声音吗\n03:58:28 康楚翊：直播间\n03:58:37 康楚翊：好",
+      view: "both",
+      tags: ["口袋房间", "康楚翊发言", "阙佳慧房间"],
+      link: ""
+    },
+    {
+      date: "2025.06.05",
+      title: "康楚翊在阙佳慧口袋房间发言（10条）",
+      desc: "康楚翊当天在阙佳慧口袋房间共发言10条（02:40:14–02:54:36），以下为全部发言原文；阙佳慧直接回复康楚翊的0条一并按时间插入。来源：阙佳慧口袋房间导出记录（2026-12-18导出）。\n02:40:14 康楚翊：出qjh和jxy互殴fo\n02:40:16 康楚翊：【视频 23秒】https://kd48-nosdn.yunxinsvr.com/NDA5MzEwOA==/bmltYV8zMDAzNzMzNDg0OTdfMTc0OTA1NTI1MTAxMl82ODhjZGQ3Ni1iNzk0LTRjYzAtYWMyNC1mMjZlNWE0NTUxMjk=\n02:41:42 康楚翊：二人已经打的不知天地为何物了\n02:42:01 康楚翊：我后面加入了\n02:42:19 康楚翊：不保护。\n02:54:24 康楚翊：明明是你欺负人家\n02:54:26 康楚翊：啊哈哈哈哈哈哈\n02:54:32 康楚翊：回复牛奶多多「？寶寶，都沒人出價你就放出來了【吓】」：哎哟我！\n02:54:34 康楚翊：忘了\n02:54:36 康楚翊：后悔",
+      view: "both",
+      tags: ["口袋房间", "康楚翊发言", "阙佳慧房间"],
+      link: ""
+    },
+    {
+      date: "2025.06.10",
+      title: "康楚翊在阙佳慧口袋房间发言（4条）",
+      desc: "康楚翊当天在阙佳慧口袋房间共发言4条（01:09:05–01:12:45），以下为全部发言原文；阙佳慧直接回复康楚翊的0条一并按时间插入。来源：阙佳慧口袋房间导出记录（2026-12-18导出）。\n01:09:05 康楚翊：谁\n01:09:30 康楚翊：仗着人家不能听语音\n01:09:34 康楚翊：说人家腿短\n01:12:45 康楚翊：回复小小灰「　　 咦？（眼睛滴溜溜地转着，好奇地四处张望）刚刚发生了什么有趣的事情吗？我好像错过了好多呀。」：？",
+      view: "both",
+      tags: ["口袋房间", "康楚翊发言", "阙佳慧房间"],
+      link: ""
+    },
+    {
+      date: "2025.06.11",
+      title: "康楚翊在阙佳慧口袋房间发言（6条）",
+      desc: "康楚翊当天在阙佳慧口袋房间共发言6条（00:32:27–00:33:35），以下为全部发言原文；阙佳慧直接回复康楚翊的0条一并按时间插入。来源：阙佳慧口袋房间导出记录（2026-12-18导出）。\n00:32:27 康楚翊：回复离开30就会变成迷路的小奶龙「为阙佳慧的作品计1分」：？\n00:32:37 康楚翊：回复牛奶多多「为阙佳慧的作品计9分」：？？？\n00:32:44 康楚翊：别回家了都\n00:33:13 康楚翊：回复秋啊粥啊（只爱小灰版）「收留唯E~」：。\n00:33:24 康楚翊：回复秋啊粥啊（只爱小灰版）「kcy回家吧，多多来我们家~」：。。。\n00:33:35 康楚翊：我生气了",
+      view: "both",
+      tags: ["口袋房间", "康楚翊发言", "阙佳慧房间"],
+      link: ""
+    },
+    {
+      date: "2025.06.14",
+      title: "康楚翊在阙佳慧口袋房间发言（2条）",
+      desc: "康楚翊当天在阙佳慧口袋房间共发言2条（02:17:44–02:17:47），以下为全部发言原文；阙佳慧直接回复康楚翊的0条一并按时间插入。来源：阙佳慧口袋房间导出记录（2026-12-18导出）。\n02:17:44 康楚翊：【图片】https://kd48-nosdn.yunxinsvr.com/NDA5MzEwOA==/bmltYV8zMDAzNzMzNDg0OTdfMTc0OTgyNDY1ODUyMF9hMjBmYjc2OS04MGI4LTQ3ZGMtOGYzYy1lMzYzNWI1ZGZlNWE=\n02:17:47 康楚翊：不让我投",
+      view: "both",
+      tags: ["口袋房间", "康楚翊发言", "阙佳慧房间"],
+      link: ""
+    },
+    {
+      date: "2025.06.30",
+      title: "康楚翊在阙佳慧口袋房间发言（1条）",
+      desc: "康楚翊当天在阙佳慧口袋房间共发言1条（00:36:45–00:36:45），以下为全部发言原文；阙佳慧直接回复康楚翊的0条一并按时间插入。来源：阙佳慧口袋房间导出记录（2026-12-18导出）。\n00:36:45 康楚翊：？",
+      view: "both",
+      tags: ["口袋房间", "康楚翊发言", "阙佳慧房间"],
+      link: ""
+    },
+    {
+      date: "2025.07.04",
+      title: "康楚翊在阙佳慧口袋房间发言（2条）",
+      desc: "康楚翊当天在阙佳慧口袋房间共发言2条（01:07:38–01:10:45），以下为全部发言原文；阙佳慧直接回复康楚翊的0条一并按时间插入。来源：阙佳慧口袋房间导出记录（2026-12-18导出）。\n01:07:38 康楚翊：回复鼠宝有力气「谁把我们的爱如火传出去了？！」：【呲牙】\n01:10:45 康楚翊：【吐】",
+      view: "both",
+      tags: ["口袋房间", "康楚翊发言", "阙佳慧房间"],
+      link: ""
+    },
+    {
+      date: "2025.07.19",
+      title: "康楚翊在阙佳慧口袋房间发言（18条）",
+      desc: "康楚翊当天在阙佳慧口袋房间共发言18条（00:04:46–00:11:43），以下为全部发言原文；阙佳慧直接回复康楚翊的0条一并按时间插入。来源：阙佳慧口袋房间导出记录（2026-12-18导出）。\n00:04:46 康楚翊：充电器呢\n00:04:52 康楚翊：研究上股市了？\n00:05:15 康楚翊：小心我找人弄你。\n00:05:48 康楚翊：回复雕龙ʕ•̫͡•ʔ「为什么老鸭9分有语音条」：你没有吗？\n00:06:15 康楚翊：我录了【菜刀】\n00:06:34 康楚翊：回复小可不是塔可「kcy我也要」：9分\n00:08:14 康楚翊：老灰你为什么不回我的翻牌。\n00:08:17 康楚翊：耍大牌？\n00:09:26 康楚翊：回复雕龙ʕ•̫͡•ʔ「新的一天了 lkw的夏天又打板了」：搞半天是打板了？\n00:09:31 康楚翊：我还以为打饭了呢\n00:09:38 康楚翊：我还寻思lkw这么馋呢\n00:09:58 康楚翊：dl自己打错了\n00:10:22 康楚翊：给lkw吃💩\n00:10:28 康楚翊：【憨笑】\n00:10:37 康楚翊：【表情图】https://former.48.cn/meta48-ai/yingwushe-video-hunyuan/AIUGC_20250701-143437_3823294fcompress.gif\n00:11:31 康楚翊：回复雕龙ʕ•̫͡•ʔ「我还就吃这套 我现在就去看」：🎓\n00:11:37 康楚翊：回复小可不是塔可「你平常不都会来的吗」：？\n00:11:43 康楚翊：回复雕龙ʕ•̫͡•ʔ「撤回」：🎓",
+      view: "both",
+      tags: ["口袋房间", "康楚翊发言", "阙佳慧房间"],
+      link: ""
+    },
+    {
+      date: "2025.07.20",
+      title: "康楚翊在阙佳慧口袋房间发言（64条）",
+      desc: "康楚翊当天在阙佳慧口袋房间共发言64条（21:11:53–21:36:10），以下为全部发言原文；阙佳慧直接回复康楚翊的1条一并按时间插入。来源：阙佳慧口袋房间导出记录（2026-12-18导出）。\n21:11:53 康楚翊：拍的像从厕所刚掏出来的\n21:12:10 康楚翊：啊哈哈哈哈哈哈哈哈哈哈！\n21:12:23 康楚翊：厕所掏出来的毛巾吗？\n21:13:20 康楚翊：【语音 4秒】https://kd48-nosdn.yunxinsvr.com/NDA5MzEwOA==/bmltYV8zMDAzNzMzNDg0OTdfMTc1MzAxNjU4OTc2Ml8wOGM0NTg4ZC01NDlmLTRkMWYtYTY4ZC1hYjlkYTQ0Njc4ODA=\n21:13:53 康楚翊：【语音 10秒】https://kd48-nosdn.yunxinsvr.com/NDA5MzEwOA==/bmltYV8zMDAzNzMzNDg0OTdfMTc1MzAxNjU4OTc2MV82YzYzM2M0MS1lM2U2LTRkZWEtYWMyOC0wOTRjOTIwODU0ODQ=\n21:14:43 康楚翊：确实挺好吃的\n21:14:47 康楚翊：下次不许拍了\n21:15:44 康楚翊：哇，是玫瑰荔枝味的毛巾卷！（好奇地探出头，舔了舔嘴唇）一定很好吃吧，佳慧姐姐！（开心地在原地蹦蹦跳跳）\n21:17:12 康楚翊：俺不中了。\n21:17:19 康楚翊：回复·柚阙德了·「你好歹开个手机闪光灯这么敷衍我们嘛😭」：？\n21:17:25 康楚翊：回复·柚阙德了·「返图拍的好看其实也没啥用」：？\n21:17:38 康楚翊：感觉有两个人格\n21:18:03 康楚翊：【语音 6秒】https://kd48-nosdn.yunxinsvr.com/NDA5MzEwOA==/bmltYV8zMDAzNzMzNDg0OTdfMTc1MzAxNjU4OTc2MV84MmI5MDdjNy1kYjQ3LTQ3NjktOGI4YS02MDExZTgxYzM0MTY=\n21:18:06 康楚翊：笑死我了\n21:18:08 康楚翊：要死啊\n21:18:40 康楚翊：【语音 4秒】https://kd48-nosdn.yunxinsvr.com/NDA5MzEwOA==/bmltYV8zMDAzNzMzNDg0OTdfMTc1MzAxNjU4OTc2MV8wZWJmMGM5NC00NjBiLTRlMWItYWFlZi1mNWQzY2QyNDE4NTU=\n21:19:32 康楚翊：她说你们先吃\n21:19:38 康楚翊：吃吧孩子们\n21:19:40 康楚翊：有福了\n21:19:58 康楚翊：回复小小灰「　　 大家都不吃，那佳慧姐姐会难过的。（耷拉着耳朵，有些失落）」：那你倒是吃啊\n21:20:23 康楚翊：ai都找借口不吃\n21:21:36 康楚翊：【图片】https://kd48-nosdn.yunxinsvr.com/NDA5MzEwOA==/bmltYV8zMDAzNzMzNDg0OTdfMTc1MzAxNjU4OTc2MV83ZjMwNzQ3Yy01OTIxLTQ5ODMtYTFmNS1lN2I5NDcyODY4ZmQ=\n21:21:39 康楚翊：【图片】https://kd48-nosdn.yunxinsvr.com/NDA5MzEwOA==/bmltYV8zMDAzNzMzNDg0OTdfMTc1MzAxNjU4OTc2MV80YmY3MmY0Zi1mNDI1LTRjMGItYmU1Mi1iZTg1OTAyMzdhNmM=\n21:21:45 康楚翊：二者的关系是？\n21:22:21 康楚翊：已经在打我了\n21:22:30 康楚翊：啊哈哈哈哈哈哈哈\n21:23:25 康楚翊：她薅我眼睫毛儿\n21:23:42 康楚翊：我啃她头皮\n21:24:50 康楚翊：回复SNH48-阙佳慧「只有这二百五一个人爱啃头皮」：你最好是【微笑】\n21:25:29 康楚翊：她昨天刚洗头\n21:25:32 康楚翊：无头皮\n21:25:38 康楚翊：想吃也没有你们\n21:25:41 康楚翊：没得出\n21:26:51 康楚翊：0️⃣人想吃\n21:27:28 康楚翊：【流泪】【流泪】\n21:27:30 康楚翊：？\n21:28:20 康楚翊：晚上睡觉别闭眼哈你【呲牙】\n21:28:28 康楚翊：今晚把你头皮啃光\n21:28:48 康楚翊：我去我和你们说\n21:29:05 康楚翊：她真的睁眼睛睡觉\n21:29:13 康楚翊：很吓人你们知道吗\n21:29:16 康楚翊：很诡异。\n21:29:45 康楚翊：不拍她丑照\n21:29:48 康楚翊：但是\n21:29:50 康楚翊：她真的\n21:30:09 康楚翊：那天她在去剧场的路上睡着了\n21:30:24 康楚翊：眼睛是睁着的\n21:30:26 康楚翊：吓死我了\n21:30:57 康楚翊：回复SNH48-阙佳慧「kcy你晚上最好睁眼睡觉」：没这个癖好\n21:31:11 康楚翊：而且她睡觉睡一半\n21:31:16 康楚翊：还能回答你的问题\n21:31:20 康楚翊：【衰】\n21:32:08 康楚翊：我问她明天有没有课\n21:32:13 康楚翊：我在上铺问的\n21:32:24 康楚翊：这姐在下铺还能回答我\n21:32:27 康楚翊：我：？\n21:32:35 康楚翊：我以为她没睡着\n21:32:53 康楚翊：【视频 4秒】https://kd48-nosdn.yunxinsvr.com/NDA5MzEwOA==/bmltYV8zMDAzNzMzNDg0OTdfMTc1MzAxNjU4OTc2MV8wMGJmNjU1NC01YjBlLTRjNzQtOGFjMS05ODI0YTk3ZDZhYTc=\n21:33:24 康楚翊：超雄qjh\n21:34:03 康楚翊：只要我以为她没睡呢\n21:34:15 康楚翊：怀民亦未寝\n21:34:31 康楚翊：下铺比格欺我老无力。\n21:34:41 阙佳慧：回复SNH48-康楚翊「下铺比格欺我老无力。」：？600号欢迎你\n21:35:44 康楚翊：老灰恶卧塌里裂\n21:36:10 康楚翊：我感觉这诗就是为她写的",
+      view: "both",
+      tags: ["口袋房间", "康楚翊发言", "阙佳慧房间"],
+      link: ""
+    },
+    {
+      date: "2025.07.21",
+      title: "康楚翊在阙佳慧口袋房间发言（5条）",
+      desc: "康楚翊当天在阙佳慧口袋房间共发言5条（03:56:01–03:57:13），以下为全部发言原文；阙佳慧直接回复康楚翊的0条一并按时间插入。来源：阙佳慧口袋房间导出记录（2026-12-18导出）。\n03:56:01 康楚翊：你们谁管管她\n03:56:13 康楚翊：大姐大半夜不睡觉一直在挠我痒痒\n03:56:57 康楚翊：很诡异\n03:57:06 康楚翊：挠的我睡不着了【微笑】\n03:57:13 康楚翊：@阙佳慧",
+      view: "both",
+      tags: ["口袋房间", "康楚翊发言", "阙佳慧房间"],
+      link: ""
+    },
+    {
+      date: "2025.07.24",
+      title: "康楚翊在阙佳慧口袋房间发言（2条）",
+      desc: "康楚翊当天在阙佳慧口袋房间共发言2条（15:17:08–15:17:19），以下为全部发言原文；阙佳慧直接回复康楚翊的0条一并按时间插入。来源：阙佳慧口袋房间导出记录（2026-12-18导出）。\n15:17:08 康楚翊：？\n15:17:19 康楚翊：深井冰啊雕龙",
+      view: "both",
+      tags: ["口袋房间", "康楚翊发言", "阙佳慧房间"],
+      link: ""
+    },
+    {
+      date: "2025.07.25",
+      title: "康楚翊在阙佳慧口袋房间发言（18条）",
+      desc: "康楚翊当天在阙佳慧口袋房间共发言18条（10:13:47–10:20:12），以下为全部发言原文；阙佳慧直接回复康楚翊的0条一并按时间插入。来源：阙佳慧口袋房间导出记录（2026-12-18导出）。\n10:13:47 康楚翊：回复SNH48-阙佳慧「龙母」：？\n10:13:48 康楚翊：我不行了\n10:14:25 康楚翊：龙母\n10:14:36 康楚翊：酵龙\n10:14:40 康楚翊：酵雕\n10:14:51 康楚翊：雕母\n10:15:09 康楚翊：龙菲\n10:15:25 康楚翊：回复雕龙ʕ•̫͡•ʔ「“我的女儿，当你出生的那一天，整个嘉兴路都在低语着你的名字，小菲菲……”」：？\n10:15:44 康楚翊：母雕\n10:15:53 康楚翊：👩🦅\n10:16:18 康楚翊：回复雕龙ʕ•̫͡•ʔ「都滚」：意思破防\n10:16:27 康楚翊：回复小菲菲吖_0803ღ「都滚」：甜 w都滚\n10:17:40 康楚翊：酵母我恨你\n10:18:18 康楚翊：酵母晚上带台球出来打嫂子/.\n10:19:04 康楚翊：龙酵\n10:19:39 康楚翊：蛟龙入海\n10:19:45 康楚翊：cp名\n10:20:12 康楚翊：刚好符合一个南同一个女童身份",
+      view: "both",
+      tags: ["口袋房间", "康楚翊发言", "阙佳慧房间"],
+      link: ""
+    },
+    {
+      date: "2025.07.27",
+      title: "康楚翊在阙佳慧口袋房间发言（8条）",
+      desc: "康楚翊当天在阙佳慧口袋房间共发言8条（03:54:56–04:30:24），以下为全部发言原文；阙佳慧直接回复康楚翊的0条一并按时间插入。来源：阙佳慧口袋房间导出记录（2026-12-18导出）。\n03:54:56 康楚翊：？\n03:54:57 康楚翊：我不行了\n03:58:44 康楚翊：别肘\n04:29:49 康楚翊：【图片】https://kd48-nosdn.yunxinsvr.com/NDA5MzEwOA==/bmltYV8zMDAzNzMzNDg0OTdfMTc1MzU1NDQ5NTY2NV8yOTQxODNlOS05ZmIzLTRjN2YtYWRmOC0wZGRiMDc3NWYzZDY=\n04:29:50 康楚翊：我不行了。\n04:30:08 康楚翊：老灰非要笑我把她卸妆膏扣个鸡爪形状出来\n04:30:12 康楚翊：我说这是三叶草\n04:30:24 康楚翊：给你扣了个阿迪达斯还不满意",
+      view: "both",
+      tags: ["口袋房间", "康楚翊发言", "阙佳慧房间"],
+      link: ""
+    },
+    {
+      date: "2025.07.30",
+      title: "康楚翊在阙佳慧口袋房间发言（1条）",
+      desc: "康楚翊当天在阙佳慧口袋房间共发言1条（02:32:10–02:32:10），以下为全部发言原文；阙佳慧直接回复康楚翊的0条一并按时间插入。来源：阙佳慧口袋房间导出记录（2026-12-18导出）。\n02:32:10 康楚翊：俺不中了。",
+      view: "both",
+      tags: ["口袋房间", "康楚翊发言", "阙佳慧房间"],
+      link: ""
+    },
+    {
       date: "2025.08.03",
       title: "总选完两人直播",
       desc: "总选结束后两人的第一场直播，全程很甜，被多次推荐补档；也是总选后两人同频集中的一场直播。",
@@ -170,6 +378,70 @@ window.SITE_DATA = {
       tags: ["总选", "直播"],
       link: "https://www.douban.com/group/topic/335412874/",
       video: "https://www.bilibili.com/video/BV1deYzzME6R/?p=2",
+    },
+    {
+      date: "2025.08.04",
+      title: "康楚翊在阙佳慧口袋房间发言（7条）",
+      desc: "康楚翊当天在阙佳慧口袋房间共发言7条（13:30:45–13:31:52），以下为全部发言原文；阙佳慧直接回复康楚翊的0条一并按时间插入。来源：阙佳慧口袋房间导出记录（2026-12-18导出）。\n13:30:45 康楚翊：回复SNH48-阙佳慧「💗 滨寿司我爱你💗」：不同意\n13:30:56 康楚翊：滨寿司会窜\n13:31:23 康楚翊：放\n13:31:36 康楚翊：寿司郎没窜\n13:31:40 康楚翊：但是等了很久\n13:31:42 康楚翊：屁股痛\n13:31:52 康楚翊：对我造成伤害500点",
+      view: "both",
+      tags: ["口袋房间", "康楚翊发言", "阙佳慧房间"],
+      link: ""
+    },
+    {
+      date: "2025.08.08",
+      title: "康楚翊在阙佳慧口袋房间发言（49条）",
+      desc: "康楚翊当天在阙佳慧口袋房间共发言49条（16:26:56–23:14:18），以下为全部发言原文；阙佳慧直接回复康楚翊的2条一并按时间插入。来源：阙佳慧口袋房间导出记录（2026-12-18导出）。\n16:26:56 康楚翊：👀\n16:27:01 康楚翊：她是不是睡着了\n16:27:09 康楚翊：发了800条微信没回\n16:27:20 康楚翊：希望你打开口袋可以回复我的消息。\n16:28:01 康楚翊：好吧\n16:28:11 康楚翊：我还以为我惹到她了。\n16:28:14 康楚翊：吓死我了\n16:28:21 康楚翊：行了那没事了\n16:28:28 康楚翊：等她睡醒了再说hh\n22:00:49 康楚翊：【图片】https://kd48-nosdn.yunxinsvr.com/NDA5MzEwOA==/bmltYV8zMDAzNzMzNDg0OTdfMTc1NDY0NTc2NDQ2MF82ZjVlODRiYy1mNzg5LTQ3YjEtYmJlNC04ZmE1YWU5NTZmNjU=\n22:00:53 康楚翊：完蛋了你\n22:00:56 康楚翊：罪证\n22:06:46 康楚翊：你先骂我的【大哭】\n22:07:02 康楚翊：请说明图中qjh为什么骂我250\n23:06:15 康楚翊：回复Leo丶「送给 阙佳慧 1个高级马卡龙」：6\n23:06:21 康楚翊：笑死我了\n23:06:22 康楚翊：啊哈哈哈哈哈\n23:06:26 康楚翊：圈如米\n23:06:33 康楚翊：yl对我咋没这样\n23:06:43 康楚翊：回复SNH48-阙佳慧「笑什么kcy」：？\n23:06:48 阙佳慧：回复SNH48-康楚翊「yl对我咋没这样」：圈如米\n23:06:58 康楚翊：回复SNH48-阙佳慧「等着你的面试视频吧」：别笑 你也过不了第二关\n23:07:10 康楚翊：我一直都在圈\n23:07:14 康楚翊：我直说的都\n23:07:18 康楚翊：【害羞】\n23:07:26 阙佳慧：回复SNH48-康楚翊「我直说的都」：666\n23:07:47 康楚翊：回复Leo丶「我对kcy只有爱 没有米」：臭bp（❌\n23:08:15 康楚翊：回复SNH48-阙佳慧「对我只有米也行」：这集更是捞的没边\n23:08:26 康楚翊：本性如此\n23:09:01 康楚翊：回复SNH48-阙佳慧「大哥别说二哥」：你是二哥\n23:09:07 康楚翊：我同意了✅\n23:09:19 康楚翊：要捞就做最捞的\n23:09:23 康楚翊：【憨笑】\n23:10:48 康楚翊：说到行李想起来了\n23:10:55 康楚翊：我把你港澳通行证扔了\n23:11:26 康楚翊：哇哈哈哈哈哈！\n23:11:28 康楚翊：吓你一跳\n23:11:33 康楚翊：其实没扔\n23:11:55 康楚翊：我妈看到了\n23:12:03 康楚翊：她收起来了hh\n23:12:12 康楚翊：我差点以为要丢了\n23:12:20 康楚翊：回复SNH48-阙佳慧「亏我还带了老婆饼给你吃」：我吃\n23:12:27 康楚翊：回复SNH48-阙佳慧「你吃屁吧」：不要啊【流泪】\n23:12:52 康楚翊：我妈是qjh毒唯\n23:13:02 康楚翊：她把qjh的证件收起来放好了\n23:13:09 康楚翊：把我的直接丢行李箱了\n23:13:11 康楚翊：呃\n23:13:12 康楚翊：啥意思\n23:13:58 康楚翊：阙实。\n23:14:13 康楚翊：妈咪为了我的友情着想\n23:14:18 康楚翊：妈妈我原谅你了",
+      view: "both",
+      tags: ["口袋房间", "康楚翊发言", "阙佳慧房间"],
+      link: ""
+    },
+    {
+      date: "2025.08.15",
+      title: "康楚翊在阙佳慧口袋房间发言（22条）",
+      desc: "康楚翊当天在阙佳慧口袋房间共发言22条（00:06:40–00:15:38），以下为全部发言原文；阙佳慧直接回复康楚翊的3条一并按时间插入。来源：阙佳慧口袋房间导出记录（2026-12-18导出）。\n00:06:40 康楚翊：回复在逃阿瑶「宝宝能不能回我我是你的梦女」：？\n00:09:14 康楚翊：老灰能不能回我我是你奶奶\n00:09:45 阙佳慧：回复SNH48-康楚翊「老灰能不能回我我是你奶奶」：？滚\n00:09:57 康楚翊：盐\n00:10:10 康楚翊：给你50\n00:10:12 康楚翊：给我点一个\n00:10:58 康楚翊：老灰能不能不回我不想收到你的翻牌\n00:11:13 康楚翊：她上次说给她10块钱告诉我一个秘密\n00:11:17 康楚翊：我给了她没说\n00:11:51 阙佳慧：回复SNH48-康楚翊「她上次说给她10块钱告诉我一个秘密」：秘密就是你被骗了\n00:11:59 康楚翊：哦对她说了\n00:12:03 康楚翊：她说我是250\n00:12:08 康楚翊：【图片】https://kd48-nosdn.yunxinsvr.com/NDA5MzEwOA==/bmltYV8zMDAzNzMzNDg0OTdfMTc1NTE3OTE2ODIwNF80ZmU5MTlmOC1mNWNlLTQzNTEtOWRjYy1kZmUyMjYxMDg5MmQ=\n00:12:12 康楚翊：她还不好意思\n00:12:17 康楚翊：所以没收\n00:12:20 康楚翊：良心哈\n00:12:56 康楚翊：200我也给\n00:13:03 康楚翊：但是记得还我1000\n00:13:06 康楚翊：高利贷\n00:13:08 阙佳慧：回复SNH48-康楚翊「200我也给」：给我250我转你500\n00:13:37 康楚翊：记得还钱\n00:14:15 康楚翊：你会给我500个巴掌\n00:14:19 康楚翊：还你1000个\n00:14:38 康楚翊：圈\n00:15:38 康楚翊：回复雕龙「凭实力挣钱 什么⭕️不⭕️的」：🦵毛滚开",
+      view: "both",
+      tags: ["口袋房间", "康楚翊发言", "阙佳慧房间"],
+      link: ""
+    },
+    {
+      date: "2025.08.16",
+      title: "康楚翊在阙佳慧口袋房间发言（5条）",
+      desc: "康楚翊当天在阙佳慧口袋房间共发言5条（00:27:23–00:28:07），以下为全部发言原文；阙佳慧直接回复康楚翊的0条一并按时间插入。来源：阙佳慧口袋房间导出记录（2026-12-18导出）。\n00:27:23 康楚翊：什么事情\n00:27:26 康楚翊：你要干啥\n00:27:31 康楚翊：虽然我知道\n00:27:42 康楚翊：她说一个马卡龙告诉你们\n00:28:07 康楚翊：送我",
+      view: "both",
+      tags: ["口袋房间", "康楚翊发言", "阙佳慧房间"],
+      link: ""
+    },
+    {
+      date: "2025.08.26",
+      title: "康楚翊在阙佳慧口袋房间发言（8条）",
+      desc: "康楚翊当天在阙佳慧口袋房间共发言8条（19:42:20–19:46:01），以下为全部发言原文；阙佳慧直接回复康楚翊的0条一并按时间插入。来源：阙佳慧口袋房间导出记录（2026-12-18导出）。\n19:42:20 康楚翊：别羡慕\n19:42:26 康楚翊：回复小希.「可能是她带了铁特标签 你也带带试试」：？\n19:43:59 康楚翊：和我发的多不多有啥关系\n19:44:06 康楚翊：是我的内容好看罢了\n19:44:08 康楚翊：【流汗】\n19:45:38 康楚翊：回复雕龙「#t #le #wlw #la #s」：？\n19:45:50 康楚翊：回复雕龙「秘籍在这了 你试试」：笑死我了\n19:46:01 康楚翊：流量密码哈",
+      view: "both",
+      tags: ["口袋房间", "康楚翊发言", "阙佳慧房间"],
+      link: ""
+    },
+    {
+      date: "2025.08.28",
+      title: "康楚翊在阙佳慧口袋房间发言（2条）",
+      desc: "康楚翊当天在阙佳慧口袋房间共发言2条（05:10:41–22:13:42），以下为全部发言原文；阙佳慧直接回复康楚翊的0条一并按时间插入。来源：阙佳慧口袋房间导出记录（2026-12-18导出）。\n05:10:41 康楚翊：回复SNH48-阙佳慧「好甜蜜」：回我微信\n22:13:42 康楚翊：？",
+      view: "both",
+      tags: ["口袋房间", "康楚翊发言", "阙佳慧房间"],
+      link: ""
+    },
+    {
+      date: "2025.09.02",
+      title: "康楚翊在阙佳慧口袋房间发言（3条）",
+      desc: "康楚翊当天在阙佳慧口袋房间共发言3条（00:55:26–00:56:26），以下为全部发言原文；阙佳慧直接回复康楚翊的0条一并按时间插入。来源：阙佳慧口袋房间导出记录（2026-12-18导出）。\n00:55:26 康楚翊：【图片】https://kd48-nosdn.yunxinsvr.com/NDA5MzEwOA==/bmltYV8zMDAzNzMzNDg0OTdfMTc1NjczNTM1MTI2MV83NWZmMTdjZC00Yzg4LTQwMTgtYWY4Mi0yMDg3YmZkOGYzNjE=\n00:55:30 康楚翊：你们推\n00:56:26 康楚翊：🦭",
+      view: "both",
+      tags: ["口袋房间", "康楚翊发言", "阙佳慧房间"],
+      link: ""
+    },
+    {
+      date: "2025.09.04",
+      title: "康楚翊在阙佳慧口袋房间发言（2条）",
+      desc: "康楚翊当天在阙佳慧口袋房间共发言2条（21:10:16–21:10:20），以下为全部发言原文；阙佳慧直接回复康楚翊的0条一并按时间插入。来源：阙佳慧口袋房间导出记录（2026-12-18导出）。\n21:10:16 康楚翊：背叛我\n21:10:20 康楚翊：吃寿司🍣",
+      view: "both",
+      tags: ["口袋房间", "康楚翊发言", "阙佳慧房间"],
+      link: ""
     },
     {
       date: "2025.09.05",
@@ -192,6 +464,54 @@ window.SITE_DATA = {
       video: "https://www.bilibili.com/video/BV1m1HhzBEqW/",
     },
     {
+      date: "2025.09.24",
+      title: "康楚翊在阙佳慧口袋房间发言（3条）",
+      desc: "康楚翊当天在阙佳慧口袋房间共发言3条（18:43:57–18:44:05），以下为全部发言原文；阙佳慧直接回复康楚翊的0条一并按时间插入。来源：阙佳慧口袋房间导出记录（2026-12-18导出）。\n18:43:57 康楚翊：懂的人都哭了\n18:44:00 康楚翊：太好吃了\n18:44:05 康楚翊：【图片】https://kd48-nosdn.yunxinsvr.com/NDA5MzEwOA==/bmltYV8zMDAzNzMzNDg0OTdfMTc1ODcwNTQ4MzA2Ml8wODYxYjg5Zi0zYjdiLTRlODctOTNkNy1mOTIzYzliMDYyMTU=",
+      view: "both",
+      tags: ["口袋房间", "康楚翊发言", "阙佳慧房间"],
+      link: ""
+    },
+    {
+      date: "2025.09.25",
+      title: "康楚翊在阙佳慧口袋房间发言（3条）",
+      desc: "康楚翊当天在阙佳慧口袋房间共发言3条（23:42:09–23:42:31），以下为全部发言原文；阙佳慧直接回复康楚翊的0条一并按时间插入。来源：阙佳慧口袋房间导出记录（2026-12-18导出）。\n23:42:09 康楚翊：笑死我了\n23:42:18 康楚翊：我不行了\n23:42:31 康楚翊：我的吗天才啊",
+      view: "both",
+      tags: ["口袋房间", "康楚翊发言", "阙佳慧房间"],
+      link: ""
+    },
+    {
+      date: "2025.09.26",
+      title: "康楚翊在阙佳慧口袋房间发言（2条）",
+      desc: "康楚翊当天在阙佳慧口袋房间共发言2条（14:37:29–14:39:04），以下为全部发言原文；阙佳慧直接回复康楚翊的0条一并按时间插入。来源：阙佳慧口袋房间导出记录（2026-12-18导出）。\n14:37:29 康楚翊：妈呀恭喜您终于醒了\n14:39:04 康楚翊：谁管【流汗】",
+      view: "both",
+      tags: ["口袋房间", "康楚翊发言", "阙佳慧房间"],
+      link: ""
+    },
+    {
+      date: "2025.09.28",
+      title: "康楚翊在阙佳慧口袋房间发言（16条）",
+      desc: "康楚翊当天在阙佳慧口袋房间共发言16条（21:37:49–21:43:21），以下为全部发言原文；阙佳慧直接回复康楚翊的0条一并按时间插入。来源：阙佳慧口袋房间导出记录（2026-12-18导出）。\n21:37:49 康楚翊：【图片】https://kd48-nosdn.yunxinsvr.com/NDA5MzEwOA==/bmltYV8zMDAzNzMzNDg0OTdfMTc1OTA1MTU3MDMzNl9lYjVkZDIxMC0xZmFlLTRiZmYtYjFiOC1iMTdjNmM3NDVkM2M=\n21:38:55 康楚翊：【图片】https://kd48-nosdn.yunxinsvr.com/NDA5MzEwOA==/bmltYV8zMDAzNzMzNDg0OTdfMTc1OTA1MTU3MDMzNl81MjhjZDQyMC1iMWNhLTQ0ZjItOTRjNS01MjQ1NWI1MmM2OWE=\n21:39:02 康楚翊：【图片】https://kd48-nosdn.yunxinsvr.com/NDA5MzEwOA==/bmltYV8zMDAzNzMzNDg0OTdfMTc1OTA1MTU3MDMzNl9iMmMwMTMwNC00ZTM0LTQwMTgtYWMxZC0xYTgwY2I4NjA5NjQ=\n21:39:14 康楚翊：【图片】https://kd48-nosdn.yunxinsvr.com/NDA5MzEwOA==/bmltYV8zMDAzNzMzNDg0OTdfMTc1OTA1MTU3MDMzNl84ZTg3YjU3ZC1lZDI2LTQxZTUtOGVlOC02ZDRhZWZmMTY0MzI=\n21:39:38 康楚翊：寓意不好\n21:39:43 康楚翊：别叫阙老哭\n21:39:49 康楚翊：太难听了\n21:40:43 康楚翊：阙别哭\n21:41:58 康楚翊：阙哭ki\n21:42:41 康楚翊：寓意不好🙀\n21:42:50 康楚翊：就叫cookie\n21:43:02 康楚翊：不加姓\n21:43:08 康楚翊：加上姓会变成人\n21:43:12 康楚翊：变成人多难受\n21:43:16 康楚翊：😱\n21:43:21 康楚翊：还要上学上班",
+      view: "both",
+      tags: ["口袋房间", "康楚翊发言", "阙佳慧房间"],
+      link: ""
+    },
+    {
+      date: "2025.10.01",
+      title: "康楚翊在阙佳慧口袋房间发言（18条）",
+      desc: "康楚翊当天在阙佳慧口袋房间共发言18条（15:30:23–15:41:53），以下为全部发言原文；阙佳慧直接回复康楚翊的0条一并按时间插入。来源：阙佳慧口袋房间导出记录（2026-12-18导出）。\n15:30:23 康楚翊：谁管管\n15:30:29 康楚翊：谁能让她起床\n15:30:38 康楚翊：出fo\n15:31:06 康楚翊：叫不起来\n15:31:46 康楚翊：摇不起来\n15:32:01 康楚翊：啥招都试了\n15:32:10 康楚翊：回复丘鹿发小财（溺爱版「把哭pigu放她脸上」：真粉丝还是👍\n15:32:33 康楚翊：她不开机\n15:33:39 康楚翊：想害死我吗都\n15:33:46 康楚翊：我怕被qjh大四了\n15:35:18 康楚翊：醒了\n15:35:21 康楚翊：很好。\n15:36:57 康楚翊：被大四了\n15:40:08 康楚翊：？\n15:40:41 康楚翊：刚打完复活赛\n15:41:23 康楚翊：🧑‍🌾与🐍\n15:41:34 康楚翊：叫她起床还大四我\n15:41:53 康楚翊：这个老鸟",
+      view: "both",
+      tags: ["口袋房间", "康楚翊发言", "阙佳慧房间"],
+      link: ""
+    },
+    {
+      date: "2025.10.05",
+      title: "阙佳慧口袋提到老康：拉上老康和竹节虫",
+      desc: "阙佳慧当晚在口袋房间聊到去足浴时亲亲，说大家都亲就不尴尬了，随后提到老康。原文节选：\n22:53:37 阙佳慧：去足浴的时候啵啵\n22:54:21 阙佳慧：大家都啵就不尴尬了\n22:54:42 阙佳慧：我拉上老康和竹节虫\n22:54:45 阙佳慧：三人一起啵\n来源：阙佳慧口袋房间导出记录（2026-12-18导出）。这是导出记录中阙佳慧文字里唯一一次直接写“老康”；未直接写过“康楚翊”或“楚翊”。",
+      view: "both",
+      tags: ["口袋房间", "阙佳慧提到康楚翊"],
+      link: ""
+    },
+    {
       date: "2025.10.06",
       title: "康楚翊口袋房间：六年级变装视频“换装不给看”",
       desc: "口袋房间里，阙佳慧向康楚翊要她六年级时拍的几条变装视频，称“看过的都说好”；康楚翊回绝：“换装不给看”“不给看”，又说“一个发电才可以看”，称那是“六年级的事儿了”。",
@@ -205,6 +525,30 @@ window.SITE_DATA = {
       ]
     },
     {
+      date: "2025.10.06",
+      title: "康楚翊在阙佳慧口袋房间发言（8条）",
+      desc: "康楚翊当天在阙佳慧口袋房间共发言8条（18:57:23–19:01:16），以下为全部发言原文；阙佳慧直接回复康楚翊的0条一并按时间插入。来源：阙佳慧口袋房间导出记录（2026-12-18导出）。\n18:57:23 康楚翊：【图片】https://kd48-nosdn.yunxinsvr.com/NDA5MzEwOA==/bmltYV8zMDAzNzMzNDg0OTdfMTc1OTc0NzAyMTYyN185NmE4YzY1ZC00NTc5LTQyYWItODhiYy0wNzU5NTE4MWE2NGY=\n18:57:26 康楚翊：谁家后裔\n18:57:48 康楚翊：太搞笑了\n18:58:05 康楚翊：运动会丢人现眼的事就交给你了\n18:58:07 康楚翊：我还有点事\n18:58:09 康楚翊：就先走了\n18:58:53 康楚翊：家人神图有了\n19:01:16 康楚翊：你不要脸粉丝还要的",
+      view: "both",
+      tags: ["口袋房间", "康楚翊发言", "阙佳慧房间"],
+      link: ""
+    },
+    {
+      date: "2025.10.07",
+      title: "康楚翊在阙佳慧口袋房间发言（14条）",
+      desc: "康楚翊当天在阙佳慧口袋房间共发言14条（18:04:39–20:15:07），以下为全部发言原文；阙佳慧直接回复康楚翊的0条一并按时间插入。来源：阙佳慧口袋房间导出记录（2026-12-18导出）。\n18:04:39 康楚翊：啥意思啊\n18:04:49 康楚翊：虽然我老哭但是我不是老哭\n18:05:40 康楚翊：我不行了\n18:05:58 康楚翊：【表情图】https://former.48.cn/meta48-ai/yingwushe-video-hunyuan/AIUGC_20250809-143702_ac0111f7compress.gif\n20:11:07 康楚翊：太阴了\n20:12:36 康楚翊：qjh粉丝太吓人了👻\n20:13:05 康楚翊：她已经看到了\n20:13:15 康楚翊：老鸟要骂人了\n20:13:20 康楚翊：我还拿给qjh看了\n20:13:23 康楚翊：没招了\n20:13:55 康楚翊：别笑。你也过不了第二关\n20:14:58 康楚翊：老鸟放过我\n20:15:01 康楚翊：我不要\n20:15:07 康楚翊：我不恋🦶",
+      view: "both",
+      tags: ["口袋房间", "康楚翊发言", "阙佳慧房间"],
+      link: ""
+    },
+    {
+      date: "2025.10.10",
+      title: "康楚翊在阙佳慧口袋房间发言（11条）",
+      desc: "康楚翊当天在阙佳慧口袋房间共发言11条（00:48:09–17:21:06），以下为全部发言原文；阙佳慧直接回复康楚翊的0条一并按时间插入。来源：阙佳慧口袋房间导出记录（2026-12-18导出）。\n00:48:09 康楚翊：如果说，珠穆朗玛峰代表一个高度，桃花潭水代表一个深度，婵娟嫦娥代表一个美度。那我说，你今生的平安好运幸福快乐就是我用心祝福的长度。特别的祝福给特别的你，祝：快乐好心情，一生幸福乐悠悠。\n17:17:27 康楚翊：【图片】https://kd48-nosdn.yunxinsvr.com/NDA5MzEwOA==/bmltYV8zMDAzNzMzNDg0OTdfMTc2MDA4MzI2Mzc3OV85ZTBiODQyOS1kNjBkLTQ5MDctOTljNy03MDBkMTI1YTQ4ZDc=\n17:17:33 康楚翊：小心点吧你们都。\n17:18:37 康楚翊：她的妆造\n17:18:49 康楚翊：穿两条王中王在腿上\n17:19:37 康楚翊：但是看上半身还是很漂亮的\n17:19:59 康楚翊：上身基础下身就不基础\n17:20:33 康楚翊：脸还是很美萌的\n17:20:56 康楚翊：暂时不能抬高\n17:21:03 康楚翊：保密妆造\n17:21:06 康楚翊：她生日发",
+      view: "both",
+      tags: ["口袋房间", "康楚翊发言", "阙佳慧房间"],
+      link: ""
+    },
+    {
       date: "2025.10.13",
       title: "灰生日：康一手操办",
       desc: "老灰生日全过程：10 月 7 日直播偷偷秀对方给自己买的生日礼物，10 月 10 日陪对方去拍生日写真，当天拍完写真后甜蜜吃饭；生日前一天两人加急收拾房间；生日当天 11 点两人分开直播，零点老康端蛋糕、切蛋糕，礼物包括能增高八厘米的鞋和一套皇帝餐具；老康是生日会主理人，第一次给阙佳慧过生日，还专门建群拉人给灰庆生。",
@@ -215,6 +559,54 @@ window.SITE_DATA = {
         { src: "assets/img/timeline-20251013-birthday-1.jpg", caption: "阙佳慧口袋房间截图" },
       ],
       video: ["https://douc.cc/8ecnMQ", "https://douc.cc/1rWKmZU"],
+    },
+    {
+      date: "2025.10.30",
+      title: "康楚翊在阙佳慧口袋房间发言（10条）",
+      desc: "康楚翊当天在阙佳慧口袋房间共发言10条（20:42:06–20:47:58），以下为全部发言原文；阙佳慧直接回复康楚翊的1条一并按时间插入。来源：阙佳慧口袋房间导出记录（2026-12-18导出）。\n20:42:06 康楚翊：老笑\n20:42:33 康楚翊：qjh别蹭！\n20:42:39 康楚翊：老笑吧\n20:43:28 康楚翊：口袋最后留念✌️\n20:43:46 康楚翊：【图片】https://kd48-nosdn.yunxinsvr.com/NDA5MzEwOA==/bmltYV8zMDAzNzMzNDg0OTdfMTc2MTgyNTk5MTk5NF9kYmUzMGJiMC02ZWRiLTRlNDMtOWFkNC01YzMxY2EyNzMzNTg=\n20:43:47 康楚翊：笑死我了\n20:43:56 康楚翊：已经在搜道歉文案了\n20:44:43 康楚翊：阙佳慧的口袋房间 被 【袋王】关闭了 2025.4.7-2025.10.30\n20:46:06 康楚翊：广场黑通稿位招租\n20:47:58 康楚翊：手机膜烂成这样新膜放了几百年懒得换\n20:48:54 阙佳慧：回复楚门之神康楚翊「手机膜烂成这样新膜放了几百年懒得换」：没钱",
+      view: "both",
+      tags: ["口袋房间", "康楚翊发言", "阙佳慧房间"],
+      link: ""
+    },
+    {
+      date: "2025.10.31",
+      title: "康楚翊在阙佳慧口袋房间发言（2条）",
+      desc: "康楚翊当天在阙佳慧口袋房间共发言2条（18:53:40–18:53:50），以下为全部发言原文；阙佳慧直接回复康楚翊的0条一并按时间插入。来源：阙佳慧口袋房间导出记录（2026-12-18导出）。\n18:53:40 康楚翊：哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈\n18:53:50 康楚翊：好意思发过来",
+      view: "both",
+      tags: ["口袋房间", "康楚翊发言", "阙佳慧房间"],
+      link: ""
+    },
+    {
+      date: "2025.11.06",
+      title: "康楚翊在阙佳慧口袋房间发言（8条）",
+      desc: "康楚翊当天在阙佳慧口袋房间共发言8条（00:16:55–00:18:57），以下为全部发言原文；阙佳慧直接回复康楚翊的0条一并按时间插入。来源：阙佳慧口袋房间导出记录（2026-12-18导出）。\n00:16:55 康楚翊：退游\n00:17:01 康楚翊：不玩了\n00:17:05 康楚翊：【发怒】\n00:17:40 康楚翊：【发怒】\n00:17:58 康楚翊：唉这不是我口袋房间\n00:18:08 康楚翊：我去点错了\n00:18:45 康楚翊：我忘了\n00:18:57 康楚翊：【发呆】",
+      view: "both",
+      tags: ["口袋房间", "康楚翊发言", "阙佳慧房间"],
+      link: ""
+    },
+    {
+      date: "2025.11.14",
+      title: "康楚翊在阙佳慧口袋房间发言（8条）",
+      desc: "康楚翊当天在阙佳慧口袋房间共发言8条（20:57:12–23:35:03），以下为全部发言原文；阙佳慧直接回复康楚翊的0条一并按时间插入。来源：阙佳慧口袋房间导出记录（2026-12-18导出）。\n20:57:12 康楚翊：你很美\n23:29:23 康楚翊：奶奶【流泪】\n23:34:23 康楚翊：姥姥\n23:34:25 康楚翊：奶奶\n23:34:31 康楚翊：妈妈\n23:34:40 康楚翊：姥姥奶\n23:35:00 康楚翊：grandmother\n23:35:03 康楚翊：👵",
+      view: "both",
+      tags: ["口袋房间", "康楚翊发言", "阙佳慧房间"],
+      link: ""
+    },
+    {
+      date: "2025.11.15",
+      title: "康楚翊在阙佳慧口袋房间发言（1条）",
+      desc: "康楚翊当天在阙佳慧口袋房间共发言1条（01:48:39–01:48:39），以下为全部发言原文；阙佳慧直接回复康楚翊的0条一并按时间插入。来源：阙佳慧口袋房间导出记录（2026-12-18导出）。\n01:48:39 康楚翊：晚安宝贝早点睡",
+      view: "both",
+      tags: ["口袋房间", "康楚翊发言", "阙佳慧房间"],
+      link: ""
+    },
+    {
+      date: "2025.11.20",
+      title: "康楚翊在阙佳慧口袋房间发言（2条）",
+      desc: "康楚翊当天在阙佳慧口袋房间共发言2条（20:41:56–20:41:57），以下为全部发言原文；阙佳慧直接回复康楚翊的0条一并按时间插入。来源：阙佳慧口袋房间导出记录（2026-12-18导出）。\n20:41:56 康楚翊：哈哈哈哈哈哈哈哈哈\n20:41:57 康楚翊：我肚肚",
+      view: "both",
+      tags: ["口袋房间", "康楚翊发言", "阙佳慧房间"],
+      link: ""
     },
     {
       date: "2025.11.25",
@@ -234,6 +626,30 @@ window.SITE_DATA = {
       video: "https://weibo.com/7884767096/5344053804809011",
     },
     {
+      date: "2025.12.05",
+      title: "康楚翊在阙佳慧口袋房间发言（2条）",
+      desc: "康楚翊当天在阙佳慧口袋房间共发言2条（18:40:51–18:41:00），以下为全部发言原文；阙佳慧直接回复康楚翊的0条一并按时间插入。来源：阙佳慧口袋房间导出记录（2026-12-18导出）。\n18:40:51 康楚翊：？\n18:41:00 康楚翊：别发了我不吃了",
+      view: "both",
+      tags: ["口袋房间", "康楚翊发言", "阙佳慧房间"],
+      link: ""
+    },
+    {
+      date: "2025.12.08",
+      title: "康楚翊在阙佳慧口袋房间发言（2条）",
+      desc: "康楚翊当天在阙佳慧口袋房间共发言2条（20:22:07–20:22:12），以下为全部发言原文；阙佳慧直接回复康楚翊的0条一并按时间插入。来源：阙佳慧口袋房间导出记录（2026-12-18导出）。\n20:22:07 康楚翊：最美刘禅\n20:22:12 康楚翊：比我打的好",
+      view: "both",
+      tags: ["口袋房间", "康楚翊发言", "阙佳慧房间"],
+      link: ""
+    },
+    {
+      date: "2025.12.18",
+      title: "康楚翊在阙佳慧口袋房间发言（3条）",
+      desc: "康楚翊当天在阙佳慧口袋房间共发言3条（23:38:34–23:45:48），以下为全部发言原文；阙佳慧直接回复康楚翊的0条一并按时间插入。来源：阙佳慧口袋房间导出记录（2026-12-18导出）。\n23:38:34 康楚翊：回复在逃阿瑶「如此高端 不得给粉丝也发一个」：🩲\n23:38:40 康楚翊：发你\n23:45:48 康楚翊：回复亞克力「要kcy有吗」：上门",
+      view: "both",
+      tags: ["口袋房间", "康楚翊发言", "阙佳慧房间"],
+      link: ""
+    },
+    {
       date: "2026.01.02",
       title: "赫兹共振公演 MC4",
       desc: "赫兹共振公演 MC4，ing 时期的阙翊不可：老灰谈到自己很重视的一段感情遭到了背叛，老康没懂老灰积累的情绪，老灰也没把“有话一定要说出来，不要等最后大爆发”听进去，直到大爆发；辩论环节老康站“恨海情天”一边。",
@@ -251,6 +667,46 @@ window.SITE_DATA = {
       link: "https://www.douban.com/group/topic/357935945/"
     },
     {
+      date: "2026.01.05",
+      title: "康楚翊在阙佳慧口袋房间发言（1条）",
+      desc: "康楚翊当天在阙佳慧口袋房间共发言1条（01:00:34–01:00:34），以下为全部发言原文；阙佳慧直接回复康楚翊的0条一并按时间插入。来源：阙佳慧口袋房间导出记录（2026-12-18导出）。\n01:00:34 康楚翊：【语音 2秒】https://kd48-nosdn.yunxinsvr.com/NDA5MzEwOA==/bmltYV8zMDAzNzMzNDg0OTdfMTc2NzUzODI3NTA1NF9iMjZhMDE3OS02NjBiLTRmMzUtYjJlZS04ZDFjNGQyODU0NmE=",
+      view: "both",
+      tags: ["口袋房间", "康楚翊发言", "阙佳慧房间"],
+      link: ""
+    },
+    {
+      date: "2026.01.06",
+      title: "康楚翊在阙佳慧口袋房间发言（3条）",
+      desc: "康楚翊当天在阙佳慧口袋房间共发言3条（23:35:22–23:36:03），以下为全部发言原文；阙佳慧直接回复康楚翊的1条一并按时间插入。来源：阙佳慧口袋房间导出记录（2026-12-18导出）。\n23:35:22 康楚翊：我第一次见到\n23:35:33 康楚翊：抬头量身高的人\n23:35:50 阙佳慧：回复楚门之神康楚翊「抬头量身高的人」：去去去\n23:36:03 康楚翊：脖子伸出二里地了拍了一张",
+      view: "both",
+      tags: ["口袋房间", "康楚翊发言", "阙佳慧房间"],
+      link: ""
+    },
+    {
+      date: "2026.01.09",
+      title: "康楚翊在阙佳慧口袋房间发言（7条）",
+      desc: "康楚翊当天在阙佳慧口袋房间共发言7条（23:55:07–23:56:31），以下为全部发言原文；阙佳慧直接回复康楚翊的0条一并按时间插入。来源：阙佳慧口袋房间导出记录（2026-12-18导出）。\n23:55:07 康楚翊：我都讲了！\n23:55:11 康楚翊：咋不记得\n23:55:25 康楚翊：李敖前女友把她痘扣了！\n23:56:15 康楚翊：回复慕晚皖qaq「！我刚跟李熬说可以让qjh问你你怎么就来了」：因为她刚问完我\n23:56:20 康楚翊：她在回翻牌\n23:56:22 康楚翊：笑炸了\n23:56:31 康楚翊：她现在已经笑炸了",
+      view: "both",
+      tags: ["口袋房间", "康楚翊发言", "阙佳慧房间"],
+      link: ""
+    },
+    {
+      date: "2026.01.10",
+      title: "康楚翊在阙佳慧口袋房间发言（3条）",
+      desc: "康楚翊当天在阙佳慧口袋房间共发言3条（00:01:51–00:02:06），以下为全部发言原文；阙佳慧直接回复康楚翊的1条一并按时间插入。来源：阙佳慧口袋房间导出记录（2026-12-18导出）。\n00:01:51 康楚翊：唉\n00:01:58 康楚翊：都对李敖差点吧！\n00:02:06 康楚翊：这样就有奔驰开了！\n00:08:32 阙佳慧：回复楚门之神康楚翊「这样就有奔驰开了！」：先接奔驰",
+      view: "both",
+      tags: ["口袋房间", "康楚翊发言", "阙佳慧房间"],
+      link: ""
+    },
+    {
+      date: "2026.01.13",
+      title: "康楚翊在阙佳慧口袋房间发言（3条）",
+      desc: "康楚翊当天在阙佳慧口袋房间共发言3条（02:09:27–02:09:35），以下为全部发言原文；阙佳慧直接回复康楚翊的1条一并按时间插入。来源：阙佳慧口袋房间导出记录（2026-12-18导出）。\n02:09:27 康楚翊：这拍的什么东西\n02:09:30 康楚翊：裤头呢\n02:09:35 康楚翊：哭头呢\n02:16:40 阙佳慧：回复楚门之神康楚翊「裤头呢」：什么裤头",
+      view: "both",
+      tags: ["口袋房间", "康楚翊发言", "阙佳慧房间"],
+      link: ""
+    },
+    {
       date: "2026.02.09",
       title: "分手前最后一场直播",
       desc: "新春公演结束后的直播，也是分手前最后一场直播：两人同桌吃饭，创造“我感觉你没有什么缺点”名场面；老康点了一杯喝的，老灰说我也想喝，老康说“你喝我的不就好了”，两人喝同一杯饮料，老灰给老康夹肉吃；不出意外是她俩最后一次可以坐在对方旁边吃饭。",
@@ -259,11 +715,35 @@ window.SITE_DATA = {
       link: "https://www.douban.com/group/topic/505392855/"
     },
     {
+      date: "2026.02.10",
+      title: "康楚翊在阙佳慧口袋房间发言（3条）",
+      desc: "康楚翊当天在阙佳慧口袋房间共发言3条（21:01:15–21:01:22），以下为全部发言原文；阙佳慧直接回复康楚翊的0条一并按时间插入。来源：阙佳慧口袋房间导出记录（2026-12-18导出）。\n21:01:15 康楚翊：咋你不回我\n21:01:20 康楚翊：还盗我图\n21:01:22 康楚翊：何意味",
+      view: "both",
+      tags: ["口袋房间", "康楚翊发言", "阙佳慧房间"],
+      link: ""
+    },
+    {
+      date: "2026.02.12",
+      title: "康楚翊在阙佳慧口袋房间发言（10条）",
+      desc: "康楚翊当天在阙佳慧口袋房间共发言10条（21:05:16–21:06:18），以下为全部发言原文；阙佳慧直接回复康楚翊的0条一并按时间插入。来源：阙佳慧口袋房间导出记录（2026-12-18导出）。\n21:05:16 康楚翊：哇\n21:05:18 康楚翊：一个鸡腿\n21:05:31 康楚翊：啥意思\n21:05:43 康楚翊：qjh给我发个\n21:05:46 康楚翊：你啥意思\n21:05:49 康楚翊：可以\n21:05:52 康楚翊：那也太多了\n21:06:10 康楚翊：我去\n21:06:16 康楚翊：1个鸡腿也没有\n21:06:18 康楚翊：啥意思呢",
+      view: "both",
+      tags: ["口袋房间", "康楚翊发言", "阙佳慧房间"],
+      link: ""
+    },
+    {
       date: "2026.02.14",
       title: "情人节大卖 · 发合照",
       desc: "情人节大卖，两人发合照。在口袋空间互发鸡腿红包：阙佳慧在康楚翊的口袋房间发 8888，康楚翊在阙佳慧的房间发 10013。前一天 2 月 13 日也发过红包。",
       view: "both",
       tags: ["情人节", "合照", "红包"],
+      link: ""
+    },
+    {
+      date: "2026.02.14",
+      title: "康楚翊在阙佳慧口袋房间发言（9条）",
+      desc: "康楚翊当天在阙佳慧口袋房间共发言9条（22:41:23–22:42:35），以下为全部发言原文；阙佳慧直接回复康楚翊的0条一并按时间插入。来源：阙佳慧口袋房间导出记录（2026-12-18导出）。\n22:41:23 康楚翊：【红包】好运都给你\n22:41:32 康楚翊：发错了\n22:41:34 康楚翊：等下\n22:42:11 康楚翊：【红包】好运都给你\n22:42:17 康楚翊：不是\n22:42:24 康楚翊：这个有点容易弄错\n22:42:27 康楚翊：界面\n22:42:29 康楚翊：有点\n22:42:35 康楚翊：难搞【坏笑】",
+      view: "both",
+      tags: ["口袋房间", "康楚翊发言", "阙佳慧房间"],
       link: ""
     },
     {
