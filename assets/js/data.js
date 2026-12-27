@@ -1934,6 +1934,15 @@ window.SITE_DATA = {
       view: "both",
       tags: ["语音厅", "相遇"],
       link: "https://www.douban.com/group/topic/508148904/"
+    },
+    {
+      date: "2026.12.25",
+      title: "红蓝大对决圣诞惊喜直播同框",
+      desc: "12 月 25 日晚红蓝大对决圣诞惊喜直播第一场，两人分属对立两组：阙佳慧在 Like a demo 组，康楚翊在天鹅组。P2 听歌识曲约 10:10 两人同时冲向话筒抢唱，被主持人叫回重来；约 27:05 抢话筒时康楚翊紧急刹车避开阙佳慧，弹幕称“老康神级避嫌”。P3 禁语词环节两组面对面坐，弹幕称两人对上话了，但回放音质较差，具体台词未能逐字确认。",
+      view: "both",
+      tags: ["圣诞直播", "同框", "红蓝大对决"],
+      link: "https://www.bilibili.com/video/BV179S3zzEzK/",
+      video: ["https://www.bilibili.com/video/BV179S3zzEzK/?p=2", "https://www.bilibili.com/video/BV1Z3Suz8EnK/"]
     }
   ],
 
